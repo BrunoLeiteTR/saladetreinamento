@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por conteudo/converter.py a partir de conteudo/sala_treinamento.xlsx.
 // Não edite à mão: altere a planilha e rode ATUALIZAR_SALA.bat.
-window.SALA_VERSAO = "2026.11.27-076548";
+window.SALA_VERSAO = "2026.11.28-21efc6";
 window.MODULOS_GRADE = [
  {
   "id": "folha",
@@ -1503,14 +1503,14 @@ window.CLIENTES = {
    ],
    "ok": [
     {
-     "texto": "Faço eu mesmo na tela dela e explico enquanto ela assiste",
+     "texto": "Faço eu mesmo {onde} na tela dela, explicando cada passo com calma enquanto ela assiste",
      "reacao": "Tá... você faz tão rápido.",
      "feedback": "O tópico foi dado, mas ela só assistiu. Treinamento expositivo demais deixa a cliente insegura depois.",
      "pratica": "Prática hands-on do cliente",
      "evidencia": "Condução: o cliente opera o sistema em 1.304 sessões bem avaliadas · Prática hands-on (oportunidade em ≈2%)"
     },
     {
-     "texto": "Prometo mandar um passo a passo por escrito e sigo para o próximo",
+     "texto": "Prometo mandar um passo a passo por escrito de {onde} e sigo para o próximo tópico",
      "reacao": "Manda, por favor... eu vou precisar.",
      "feedback": "Material de apoio ajuda, mas não substitui a prática. Primeiro ela faz, depois você manda o material.",
      "pratica": "Prática hands-on do cliente",
@@ -1519,14 +1519,14 @@ window.CLIENTES = {
    ],
    "armadilha": [
     {
-     "texto": "Digo que é simples e passo rápido para sobrar tempo",
+     "texto": "Digo que esse tópico é bem simples e passo rápido, para sobrar mais tempo para a prática",
      "reacao": "Simples pra você, né...",
      "feedback": "Avançar sem confirmar o entendimento só adia a dúvida. Para quem já está insegura, \"é simples\" soa como \"você deveria saber\".",
      "pratica": "Validação de entendimento incremental",
      "evidencia": "Condução: Validação de entendimento incremental (oportunidade em ≈10%)"
     },
     {
-     "texto": "Aproveito e já mostro todas as exceções e casos raros desse tópico",
+     "texto": "Aproveito e já mostro todas as exceções e casos raros desse tópico, para ela não ser pega de surpresa",
      "reacao": "Nossa... agora misturou tudo.",
      "feedback": "Começar pelos detalhes antes da visão geral confunde. Primeiro o caminho principal, com ela operando.",
      "pratica": "Sequenciamento e estruturação do conteúdo",
@@ -1562,7 +1562,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Leio a pauta completa, com todos os tópicos, antes de abrir o sistema",
+     "texto": "Apresento a pauta completa, tópico por tópico, para ela saber exatamente tudo o que vamos ver antes de abrir o sistema",
      "feedback": "Mostrar o roteiro organiza, mas uma lista longa assusta quem está insegura. Combine o objetivo do dia e vá para a prática.",
      "reacao": "Nossa... é bastante coisa.",
      "efeitos": {
@@ -1574,7 +1574,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Digo que o Domínio é bem mais fácil que o {origem} e que ela logo se acostuma",
+     "texto": "Tranquilizo dizendo que o Domínio é bem mais fácil que o {origem} e que em poucos dias ela se acostuma com tudo",
      "feedback": "Minimizar o medo não tranquiliza, e comparar sistemas com julgamento não ajuda. Acolha a insegurança e mostre o caminho na prática.",
      "reacao": "Hum... tá bom, né.",
      "efeitos": {
@@ -1609,7 +1609,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Prometo mandar a gravação e um passo a passo e continuo",
+     "texto": "Prometo mandar a gravação e um passo a passo por escrito depois da sessão e sigo para não atrasar a pauta",
      "feedback": "Material de apoio é ótimo, mas não resolve a dúvida de agora. Primeiro recapitule e deixe ela fazer.",
      "reacao": "Tá... ajuda.",
      "efeitos": {
@@ -1621,7 +1621,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Repito tudo de novo, só que mais rápido, para recuperar o tempo",
+     "texto": "Repito a explicação inteira desde o começo, num ritmo mais rápido, para recuperar o tempo que perdemos",
      "feedback": "Mais rápido, para quem já se perdeu, é a receita para ela desistir. Desacelere, recapitule e passe o controle para ela.",
      "reacao": "...",
      "efeitos": {
@@ -1655,7 +1655,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Digo que qualquer dúvida é só ligar para o suporte",
+     "texto": "Digo que qualquer dúvida é só abrir um chamado no suporte, que eles ajudam no dia a dia até a próxima sessão",
      "feedback": "O suporte existe, mas sem lição de casa e próxima data a cliente sai sem rumo.",
      "reacao": "Tá... tomara que eu lembre.",
      "efeitos": {
@@ -1667,7 +1667,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Aproveito os minutos finais para adiantar o conteúdo do {proximo}",
+     "texto": "Aproveito os minutos finais para adiantar o conteúdo do {proximo}, assim ela já chega na próxima sabendo mais",
      "feedback": "Tópicos demais e sessão estourando o tempo é uma das oportunidades mais vistas (≈15%). Cada treinamento tem a sua grade.",
      "reacao": "Agora misturou tudo na minha cabeça...",
      "efeitos": {
@@ -1763,14 +1763,14 @@ window.CLIENTES = {
    ],
    "ok": [
     {
-     "texto": "Mostro o caminho e sigo, sem entrar no porquê",
+     "texto": "Mostro {onde} e sigo para o próximo tópico, sem entrar no porquê da configuração",
      "reacao": "Tá. Vamos ver.",
      "feedback": "O tópico foi dado, mas para o cliente cético o porquê é o que convence. Sem ele, a resistência volta no próximo passo.",
      "pratica": "Explicação do porquê das configurações",
      "evidencia": "Condução: Explicação do \"porquê\" das configurações (≈18% dos registros)"
     },
     {
-     "texto": "Explico em detalhes como era no {origem} antes de mostrar o Domínio",
+     "texto": "Explico em detalhes como era no {origem} antes de mostrar o Domínio, para ele fazer a ponte",
      "reacao": "Isso eu já sei, né.",
      "feedback": "Comparar ajuda, mas gastar tempo no sistema antigo não ensina o novo. Mostre o Domínio e cite só a diferença que importa.",
      "pratica": "Adaptação ao contexto e perfil do cliente",
@@ -1784,14 +1784,14 @@ window.CLIENTES = {
    ],
    "armadilha": [
     {
-     "texto": "Digo que no Domínio é melhor e que ele não precisa entender o motivo",
+     "texto": "Mostro {onde} e digo que no Domínio esse processo é melhor, então ele não precisa se preocupar com o motivo",
      "reacao": "Hum. Todo mundo fala isso.",
      "feedback": "Julgar o sistema anterior e pular o porquê gera resistência. Sobre outros sistemas, descreva as diferenças de forma factual e respeitosa.",
      "pratica": "Adaptação ao contexto e perfil do cliente",
      "evidencia": "Condução: Adaptação ao contexto e perfil do cliente (≈14% dos registros)"
     },
     {
-     "texto": "Entro numa discussão sobre qual sistema é melhor",
+     "texto": "Entro na discussão sobre qual sistema é melhor, para defender o Domínio com argumentos",
      "reacao": "Então vamos discutir mesmo...",
      "feedback": "Discutir com o cliente consome a sessão e não ensina nada. Mostre o resultado na base dele.",
      "pratica": "Gestão de tempo e escopo da sessão",
@@ -1827,7 +1827,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Peço um voto de confiança e sigo o roteiro padrão",
+     "texto": "Peço um voto de confiança, explico que a transição leva um tempo e sigo o roteiro padrão do treinamento",
      "feedback": "Não cria atrito, mas também não conquista. Comece por um resultado concreto na base dele.",
      "reacao": "Tá. Vamos ver.",
      "efeitos": {
@@ -1839,7 +1839,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Listo os motivos pelos quais o Domínio é melhor que o {origem}",
+     "texto": "Apresento os motivos pelos quais o Domínio é superior ao {origem}, com os recursos que o sistema antigo não tem",
      "feedback": "Discutir com o cliente e criticar o concorrente gera resistência. Sobre outros sistemas, descreva as diferenças de forma factual e respeitosa.",
      "reacao": "Hum. Todo mundo fala isso.",
      "efeitos": {
@@ -1874,7 +1874,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Ignoro o comentário e sigo em frente",
+     "texto": "Deixo o comentário passar sem entrar na discussão e sigo para o próximo passo, para não perder o ritmo da sessão",
      "feedback": "Ignorar não resolve a objeção. Ela volta no próximo passo.",
      "reacao": "...",
      "efeitos": {
@@ -1886,7 +1886,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Concordo que é mais burocrático, para não criar atrito",
+     "texto": "Concordo com ele que o processo aqui é mais burocrático mesmo e digo que com o tempo ele pega o jeito, para não criar atrito agora",
      "feedback": "Concordar sem contexto reforça a resistência. Mostre o motivo por trás do processo.",
      "reacao": "Então eu tinha razão...",
      "efeitos": {
@@ -1921,7 +1921,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Digo que na próxima a gente continua de onde parou",
+     "texto": "Digo que na próxima sessão a gente continua exatamente de onde parou, sem ele precisar fazer nada até lá",
      "feedback": "Sem tarefa e sem conferência combinada, a próxima sessão começa do zero.",
      "reacao": "Tá. Me manda o horário.",
      "efeitos": {
@@ -1933,7 +1933,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Corro para mostrar mais um tópico nos minutos finais",
+     "texto": "Aproveito os minutos finais para mostrar correndo mais um tópico, para ele sair com mais conteúdo",
      "feedback": "Correr no fim gera erro, e erro vira munição para o cliente cético. Respeite o tempo e o escopo.",
      "reacao": "Isso tá certo? Não deu pra conferir nada.",
      "efeitos": {
@@ -2038,7 +2038,7 @@ window.CLIENTES = {
    ],
    "ok": [
     {
-     "texto": "Explico com calma, todos os detalhes, mesmo ela olhando o relógio",
+     "texto": "Explico {onde} com calma, com todos os detalhes, mesmo ela olhando o relógio",
      "reacao": "Tá... mas acelera, por favor.",
      "feedback": "O conteúdo passou, mas o ritmo não respeitou a cliente. Priorize o essencial e transforme o resto em tarefa.",
      "pratica": "Adaptação ao contexto e perfil do cliente",
@@ -2050,7 +2050,7 @@ window.CLIENTES = {
      }
     },
     {
-     "texto": "Faço eu mesmo, rapidinho, enquanto ela olha",
+     "texto": "Faço eu mesmo {onde}, rapidinho, enquanto ela acompanha pela tela compartilhada",
      "reacao": "Ok, foi rápido.",
      "feedback": "Foi rápido, mas ela não executou. Na primeira vez sozinha, a dúvida volta.",
      "pratica": "Prática hands-on do cliente",
@@ -2059,7 +2059,7 @@ window.CLIENTES = {
    ],
    "armadilha": [
     {
-     "texto": "Pulo o tópico porque ela está com pressa",
+     "texto": "Pulo esse tópico porque ela está com pressa e deixo o caminho anotado no resumo",
      "reacao": "Ótimo, próximo!",
      "feedback": "A Grade Oficial prevalece: o tópico é obrigatório. Dá para ser rápido, não dá para pular.",
      "pratica": "Gestão de tempo e escopo da sessão",
@@ -2072,7 +2072,7 @@ window.CLIENTES = {
      "pula": true
     },
     {
-     "texto": "Combino de mandar um vídeo sobre esse tópico depois",
+     "texto": "Combino de mandar um vídeo sobre esse tópico depois, para ela assistir quando tiver tempo",
      "reacao": "Manda que eu vejo.",
      "feedback": "Material de apoio não substitui o tópico obrigatório. Dois minutos com ela executando resolveriam.",
      "pratica": "Gestão de tempo e escopo da sessão",
@@ -2109,7 +2109,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Peço que ela reserve mais tempo nas próximas sessões",
+     "texto": "Peço que ela reserve mais tempo na agenda das próximas sessões, porque o conteúdo de hoje é extenso",
      "feedback": "Não resolve a sessão de hoje. Trabalhe com o tempo disponível e priorize.",
      "reacao": "Mais tempo eu não tenho...",
      "efeitos": {
@@ -2121,7 +2121,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Prometo passar tudo bem rápido para ela sair mais cedo",
+     "texto": "Prometo passar por todos os tópicos bem rápido, para ela conseguir sair mais cedo da reunião",
      "feedback": "Prometer pressa é a receita para pular tópico e não ensinar nada direito. Combine o escopo, não a velocidade.",
      "reacao": "Então acelera!",
      "efeitos": {
@@ -2156,7 +2156,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Combino de mandar um vídeo sobre isso depois",
+     "texto": "Combino de mandar um vídeo explicando essa parte depois e sigo para o próximo tópico",
      "feedback": "Material de apoio ajuda, mas o conteúdo fica sem prática. Dois minutos com ela operando resolveriam.",
      "reacao": "Manda que eu vejo.",
      "efeitos": {
@@ -2168,7 +2168,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Pulo: a cliente manda",
+     "texto": "Pulo essa parte como ela pediu, afinal a cliente conhece a própria rotina e prefere ver sozinha",
      "feedback": "A Grade Oficial prevalece. Pular agora vira retrabalho quando ela estiver sozinha.",
      "reacao": "Ótimo, próximo!",
      "efeitos": {
@@ -2203,7 +2203,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Digo que mando tudo por e-mail depois",
+     "texto": "Digo que mando por e-mail o resumo e os próximos passos assim que a reunião acabar",
      "feedback": "É rápido, mas sem lição de casa combinada a cliente não sabe por onde começar.",
      "reacao": "Tá, manda.",
      "efeitos": {
@@ -2215,7 +2215,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Seguro ela mais 20 minutos para terminar o que faltou",
+     "texto": "Peço mais 20 minutos para terminar o que faltou, assim ela não fica com nada pendente",
      "feedback": "Estourar o tempo de uma cliente apressada é perder a confiança dela. Respeite a agenda e marque a continuação.",
      "reacao": "Eu avisei que estava com pressa!",
      "efeitos": {
@@ -2310,7 +2310,7 @@ window.CLIENTES = {
    ],
    "ok": [
     {
-     "texto": "Respondo todas as curiosidades na hora, uma por uma",
+     "texto": "Respondo todas as curiosidades dele na hora, uma por uma, antes de seguir com {onde}",
      "reacao": "Que aula! E aquela outra coisa?",
      "feedback": "Ele adorou, mas a sessão perdeu tempo. Conversas paralelas extensas são o que mais estoura o horário.",
      "pratica": "Gestão de tempo e escopo da sessão",
@@ -2322,7 +2322,7 @@ window.CLIENTES = {
      }
     },
     {
-     "texto": "Faço eu mesmo enquanto converso com ele sobre outros assuntos",
+     "texto": "Faço eu mesmo {onde} enquanto converso com ele sobre os outros assuntos que ele trouxe",
      "reacao": "Ah, já foi? Nem vi.",
      "feedback": "O tópico passou sem ele executar e com a atenção dividida.",
      "pratica": "Prática hands-on do cliente",
@@ -2331,7 +2331,7 @@ window.CLIENTES = {
    ],
    "armadilha": [
     {
-     "texto": "Aproveito a curiosidade e já mostro tópicos de outros treinamentos",
+     "texto": "Aproveito a curiosidade dele e já mostro os tópicos de outros treinamentos que ele perguntou",
      "reacao": "Uau! Mas... onde a gente estava mesmo?",
      "feedback": "Pular entre treinamentos tira a ordem lógica e estoura o tempo. Cada treinamento tem a sua grade.",
      "pratica": "Sequenciamento e estruturação do conteúdo",
@@ -2343,7 +2343,7 @@ window.CLIENTES = {
      }
     },
     {
-     "texto": "Corto as perguntas dele: \"isso não está na pauta\"",
+     "texto": "Corto as perguntas dele com um \"isso não está na pauta de hoje\" e sigo com o tópico",
      "reacao": "Ah... tá bom. Desculpa.",
      "feedback": "Cortar seco esfria o cliente. Anote as perguntas e diga em qual treinamento cada uma entra.",
      "pratica": "Adaptação ao contexto e perfil do cliente",
@@ -2379,7 +2379,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Deixo ele contar tudo o que quer antes de começar",
+     "texto": "Deixo ele contar tudo o que quer automatizar antes de começar, para conhecer bem o escritório",
      "feedback": "Conhecer o cliente é ótimo, mas sem limite de tempo a abertura engole o primeiro tópico.",
      "reacao": "...e tem mais uma coisa!",
      "efeitos": {
@@ -2391,7 +2391,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Digo que não dá tempo e vou direto para o primeiro tópico",
+     "texto": "Explico que hoje não vai dar tempo para isso e vou direto para o primeiro tópico da grade",
      "feedback": "Pular o contexto do cliente é oportunidade de melhoria (≈11%). Dois minutos de escuta direcionam a sessão inteira.",
      "reacao": "Ah... tá. Achei que ia ajudar.",
      "efeitos": {
@@ -2426,7 +2426,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Respondo rapidinho cada uma, por cima",
+     "texto": "Respondo rapidinho cada uma das três perguntas, por cima, para ele ficar satisfeito, e seguimos",
      "feedback": "Respostas por cima consomem tempo e não ensinam. Melhor anotar e tratar no treinamento certo.",
      "reacao": "Que legal! E aquela outra...",
      "efeitos": {
@@ -2438,7 +2438,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Abro outro módulo e mostro tudo agora",
+     "texto": "Aproveito o interesse dele, abro o outro módulo e mostro as integrações agora mesmo",
      "feedback": "Sair da pauta para atender curiosidades estoura a sessão e deixa a grade de hoje pela metade.",
      "reacao": "Uau! Mas... e o que a gente estava vendo?",
      "efeitos": {
@@ -2473,7 +2473,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "ok",
-     "texto": "Digo que ele pode perguntar no suporte quando quiser",
+     "texto": "Digo que ele pode tirar essas dúvidas com o suporte quando quiser, pelo chat ou telefone, que eles respondem rapidinho no dia a dia",
      "feedback": "Sem próximos passos, as perguntas dele viram chamados soltos.",
      "reacao": "Ah, tá. Vou mandar tudo lá então.",
      "efeitos": {
@@ -2485,7 +2485,7 @@ window.CLIENTES = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Fico mais meia hora respondendo as perguntas",
+     "texto": "Fico mais meia hora depois do horário respondendo todas as perguntas, já que ele está tão interessado",
      "feedback": "Estourar o horário para conversar não respeita a agenda de ninguém. Marque a continuação.",
      "reacao": "Nossa, já é essa hora?",
      "efeitos": {
@@ -2678,7 +2678,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Encerro a reunião e remarco para quando o certificado estiver ok",
+     "texto": "Encerro a reunião por aqui e remarco o treinamento para quando o certificado estiver instalado e funcionando",
      "feedback": "Remarcar desperdiça a agenda. Dava para seguir com cadastros e cálculo, que não dependem do certificado.",
      "reacao": "Ah... tá. Fica pra outro dia então.",
      "efeitos": {
@@ -2690,7 +2690,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Passo o resto da sessão tentando reinstalar o certificado ao vivo",
+     "texto": "Uso o resto da sessão para reinstalar o certificado ao vivo com ela e com a TI, até a importação do eSocial funcionar, e só depois seguimos a pauta",
      "feedback": "É a oportunidade de melhoria nº 1 dos treinamentos: problema técnico consumindo a sessão sem estratégia de contorno. Registre, delegue e siga com o conteúdo.",
      "reacao": "Já faz meia hora nisso...",
      "efeitos": {
@@ -2728,7 +2728,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Não tenho certeza. Vou confirmar e respondo no fim da sessão",
+      "texto": "Não lembro onde fica no Domínio. Vou confirmar com a equipe e te respondo no fim da sessão",
       "feedback": "Melhor do que inventar, mas é uma diferença clássica de quem vem do Contmatic e vale saber de cor.",
       "reacao": "Tá bom...",
       "efeitos": {
@@ -2740,7 +2740,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Em Controle > Parâmetros ela ativa o mês antes de cada cálculo",
+      "texto": "Em Controle > Parâmetros ela ativa a competência do mês antes de cada cálculo, do mesmo jeito que fazia no Contmatic",
       "feedback": "Esse passo não existe no Domínio. Inventar caminho de tela é o erro mais caro: a cliente vai procurar uma opção que não existe.",
       "reacao": "Ah, então é igual... vou anotar.",
       "efeitos": {
@@ -2821,7 +2821,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Digo que dá para ver isso mais para frente",
+      "texto": "Digo que essa decisão pode ficar para mais adiante, quando ela já estiver usando o sistema",
       "feedback": "Adiar uma decisão que trava depois do primeiro cálculo é arriscado. Vale decidir agora.",
       "reacao": "Tá, depois a gente vê.",
       "efeitos": {
@@ -2833,7 +2833,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Digo que pode trocar quando quiser",
+      "texto": "Digo que pode trocar a tabela de rubricas da empresa quando quiser, a qualquer momento, sem nenhum impacto nos cálculos",
       "feedback": "Depois do cálculo validado o sistema bloqueia: \"Alteração não permitida\".",
       "reacao": "Então vou deixar pra decidir depois.",
       "efeitos": {
@@ -2917,7 +2917,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Deixo os duplicados lá, não atrapalham",
+      "texto": "Deixo os duplicados no painel, porque não atrapalham os envios do mês e somem sozinhos depois do próximo fechamento",
       "feedback": "Ficar com pendência no painel confunde a cliente nos próximos envios. Melhor resolver agora.",
       "reacao": "Hum, vou ficar olhando aquilo vermelho...",
       "efeitos": {
@@ -2929,7 +2929,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Excluo a vigência nova que criamos",
+      "texto": "Excluo a vigência nova que criamos, já que foi ela que gerou os duplicados no painel",
       "feedback": "Sem a vigência nova o Domínio não sobe a tabela ao eSocial e não envia a folha.",
       "reacao": "Pronto, sumiu o aviso.",
       "efeitos": {
@@ -2966,7 +2966,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Criamos a vigência em janeiro, para ficar organizado",
+      "texto": "Criamos a vigência nova a partir de janeiro, para o ano ficar organizado do começo ao fim",
       "feedback": "Janeiro duplica os eventos que o sistema anterior já enviou. A vigência começa no mês de início no Domínio.",
       "reacao": "Janeiro, então.",
       "efeitos": {
@@ -2978,7 +2978,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Não precisa: se o fator é igual, mantém como está",
+      "texto": "Não precisa: se o fator é igual ao do ano passado, mantemos a vigência que já está cadastrada e o eSocial continua aceitando os eventos",
       "feedback": "Sem vigência nova, o Domínio não gera S-1200/S-1210/S-1299.",
       "reacao": "Ótimo, menos trabalho.",
       "efeitos": {
@@ -3015,7 +3015,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Digo que é normal e depois olhamos com calma",
+      "texto": "Digo que isso é normal na conversão e que depois olhamos com calma, para não atrasar a pauta",
       "feedback": "Adiar deixa o cliente inseguro justamente num ponto crítico. Em um minuto dava para mostrar a Matrícula eSocial.",
       "reacao": "Hum... tá.",
       "efeitos": {
@@ -3027,7 +3027,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Altero a Matrícula eSocial para 511, assim fica tudo igual",
+      "texto": "Altero a Matrícula eSocial para 511, assim o código interno e a matrícula ficam iguais e ela não precisa decorar dois números",
       "feedback": "Matrícula diferente do portal duplica o trabalhador no eSocial (erro 723, matrícula divergente).",
       "reacao": "Tá... mas isso não vai dar problema no eSocial?",
       "efeitos": {
@@ -3103,7 +3103,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: a importação não traz PIS, RG, nome do pai e da mãe, histórico de férias, afastamentos e médias. Completamos a partir do sistema anterior",
+      "texto": "Não: PIS, RG, nome dos pais, férias, afastamentos e médias não vêm na importação. Completamos a partir do sistema anterior",
       "feedback": "A importação do eSocial traz o cadastro. PIS, RG, filiação, férias, afastamentos, médias e folhas calculadas ficam de fora.",
       "reacao": "Ainda bem! Ia faltar coisa no cadastro.",
       "efeitos": {
@@ -3115,7 +3115,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Digo que o que faltar ela descobre quando precisar",
+      "texto": "Digo que o que faltar ela vai descobrindo quando precisar, e completa no cadastro na hora, conforme os cálculos forem pedindo",
       "feedback": "Descobrir a falta na hora de uma férias ou rescisão gera retrabalho e insegurança.",
       "reacao": "Hum, tá...",
       "efeitos": {
@@ -3127,7 +3127,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Digo que sim, vem tudo do eSocial",
+      "texto": "Confirmo que sim: a importação do eSocial traz o cadastro completo dos empregados",
       "feedback": "Errado: vários dados não vêm na importação e vão faltar nos cálculos.",
       "reacao": "Que bom, então tá pronto!",
       "efeitos": {
@@ -3164,7 +3164,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Conferimos depois que rodarmos as primeiras folhas",
+      "texto": "Conferimos os períodos de férias depois de rodar as primeiras folhas, quando ela já estiver mais segura",
       "feedback": "Tarde demais: erro descoberto depois de algumas folhas exige excluir e recalcular.",
       "reacao": "Tá, depois a gente vê.",
       "efeitos": {
@@ -3176,7 +3176,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim, vieram completos",
+      "texto": "Confirmo que sim: os períodos aquisitivos vêm completos junto com a importação do eSocial",
       "feedback": "Os períodos aquisitivos não vêm do eSocial. As férias vão sair erradas.",
       "reacao": "Ótimo, menos uma coisa!",
       "efeitos": {
@@ -3213,7 +3213,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Lanço a diferença como rubrica na folha deste mês",
+      "texto": "Lanço a diferença do reajuste como rubrica na folha deste mês, assim o valor fica certo",
       "feedback": "Resolve o valor, mas o histórico de salário fica errado para férias, 13º e rescisão.",
       "reacao": "Tá... funciona por enquanto.",
       "efeitos": {
@@ -3225,7 +3225,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Mudo a data do reajuste para depois da última alteração, só para gravar",
+      "texto": "Mudo a data do reajuste para depois da última alteração salarial, só para o sistema deixar gravar o valor novo",
       "feedback": "A data errada distorce o histórico e os cálculos retroativos.",
       "reacao": "Gravou! Resolvido.",
       "efeitos": {
@@ -3262,7 +3262,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Cadastro todos de novo para garantir",
+      "texto": "Cadastramos todos os feriados do ano de novo, para garantir que nenhum ficou faltando",
       "feedback": "Retrabalho: eles já existem. Basta validar os municipais.",
       "reacao": "Nossa, vai dar trabalho...",
       "efeitos": {
@@ -3274,7 +3274,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Excluo os feriados que a empresa não usa para limpar a lista",
+      "texto": "Excluímos os feriados que a empresa não usa, para a lista ficar mais limpa e fácil de conferir",
       "feedback": "Nunca excluir feriado: impacta DSR e vencimentos em todos os módulos.",
       "reacao": "Pronto, ficou mais limpinho.",
       "efeitos": {
@@ -3311,7 +3311,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Explico toda a teoria de rubricas antes de responder",
+      "texto": "Antes de responder, explico toda a teoria de rubricas e eventos, para ela entender o contexto",
       "feedback": "Conteúdo certo na hora errada: rubricas são do Folha Intermediário. Bastava explicar quando o S-1210 sobe.",
       "reacao": "Rubrica... incidência... nossa.",
       "efeitos": {
@@ -3323,7 +3323,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Mando o S-1210 do adiantamento agora para adiantar",
+      "texto": "Enviamos o S-1210 do adiantamento agora, separado da folha, para adiantar e não acumular tantos eventos no fim do mês",
       "feedback": "Enviado isolado, antes do S-1200, o S-1210 duplica no eSocial e precisa ser excluído e reenviado.",
       "reacao": "Enviado! Era isso, né?",
       "efeitos": {
@@ -3397,7 +3397,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Abro um chamado no suporte para investigar",
+      "texto": "Abro um chamado no suporte para investigar a diferença do INSS e retorno com a resposta",
       "feedback": "É uma diferença conhecida e explicável na hora. Chamado só atrasa.",
       "reacao": "Tá, aguardo.",
       "efeitos": {
@@ -3409,7 +3409,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Ajusto o INSS na alteração de cálculo para bater",
+      "texto": "Ajusto o valor do INSS na alteração de cálculo, para bater exatamente com o sistema antigo, centavo por centavo, neste mês",
       "feedback": "Nunca alterar INSS, FGTS ou IR em meses que serão enviados ao eSocial: o eSocial recalcula e diverge.",
       "reacao": "Bateu! Ótimo.",
       "efeitos": {
@@ -3611,7 +3611,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Abro chamado e deixamos a rescisão para outro dia",
+     "texto": "Abro um chamado no suporte para investigar o cálculo e deixamos a rescisão para outro dia",
      "feedback": "É um erro conhecido, resolvido no cadastro em um minuto. Escalar é para o que você não consegue resolver.",
      "reacao": "Mas eu preciso pagar essa rescisão...",
      "efeitos": {
@@ -3623,7 +3623,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Lanço aviso, férias e 13º à mão com rubricas na rescisão",
+     "texto": "Lanço o aviso prévio, as férias e o 13º à mão com rubricas na rescisão, para o valor fechar com o que ela esperava",
      "feedback": "Mascara a causa: as próximas rescisões vão sair erradas de novo, e o eSocial recebe dados inconsistentes.",
      "reacao": "Fechou o valor... mas deu um trabalhão.",
      "efeitos": {
@@ -3661,7 +3661,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Recriamos agora, uma por uma, todas as rubricas do sistema antigo",
+      "texto": "Recriamos agora, uma por uma, todas as rubricas que ela usava no sistema antigo",
       "feedback": "Retrabalho: crie conforme a demanda, copiando rubricas parecidas.",
       "reacao": "Nossa, são muitas...",
       "efeitos": {
@@ -3673,7 +3673,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Altero as rubricas padrão para ficarem iguais às antigas",
+      "texto": "Altero as rubricas padrão do Domínio para ficarem iguais às que ela usava no sistema antigo, com os mesmos códigos",
       "feedback": "Nunca alterar as rubricas padrão: o sistema avisa ao gravar. Copie e crie a sua.",
       "reacao": "Pronto, igualzinho ao antigo.",
       "efeitos": {
@@ -3710,7 +3710,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Excluo o fixo e lanço como mensal todo mês",
+      "texto": "Excluo o lançamento fixo e passamos a lançar a insalubridade como mensal, com o valor novo",
       "feedback": "Funciona, mas vira trabalho manual todo mês e pode ser esquecido.",
       "reacao": "Todo mês? Hum.",
       "efeitos": {
@@ -3722,7 +3722,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Edito o valor direto no lançamento existente",
+      "texto": "Edito o valor direto no lançamento fixo existente, que é o jeito mais rápido de atualizar a insalubridade",
       "feedback": "Perde o histórico: um reprocessamento de meses passados sai com o valor novo.",
       "reacao": "Feito, rapidinho.",
       "efeitos": {
@@ -3759,7 +3759,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Digitamos tudo à mão este mês e vemos depois",
+      "texto": "Digitamos os valores à mão este mês, para não travar a folha, e deixamos a importação para depois",
       "feedback": "Resolve hoje, mas o tópico é justamente a importação.",
       "reacao": "À mão de novo...",
       "efeitos": {
@@ -3771,7 +3771,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Uso a matrícula eSocial como código do empregado na planilha",
+      "texto": "Uso a Matrícula eSocial como código do empregado na planilha antiga, que assim o sistema reconhece cada um",
       "feedback": "O código é o do cadastro no Domínio, não a matrícula eSocial.",
       "reacao": "Pronto, preenchi.",
       "efeitos": {
@@ -3808,7 +3808,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Uso a rubrica genérica de desconto e vemos se dá certo",
+      "texto": "Uso a rubrica genérica de desconto que já existe, testamos num empregado e vemos se o eSocial aceita",
       "feedback": "Testar no escuro com dado de trabalhador é arriscado. A regra é clara: naturezas 9254/9255.",
       "reacao": "Vamos ver...",
       "efeitos": {
@@ -3820,7 +3820,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Crio uma rubrica nova de desconto, sem natureza específica",
+      "texto": "Crio uma rubrica nova de desconto, sem natureza específica, só para o consignado",
       "feedback": "Sem natureza 9254/9255, o consignado não é aceito.",
       "reacao": "Criada!",
       "efeitos": {
@@ -3857,7 +3857,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Pode, se for uma diferença pequena",
+      "texto": "Pode, desde que seja só para diferenças pequenas, de alguns reais, e anotando o motivo",
       "feedback": "Abre um precedente perigoso: o problema de configuração continua escondido.",
       "reacao": "Tá, só nas pequenas.",
       "efeitos": {
@@ -3869,7 +3869,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode, inclusive INSS e IR",
+      "texto": "Pode, inclusive para ajustar INSS e IR quando o valor não bater com o que ela calculava no sistema antigo, todo mês",
       "feedback": "Nunca alterar INSS, FGTS ou IR em meses enviados ao eSocial: o eSocial recalcula e diverge.",
       "reacao": "Ótimo, resolve tudo!",
       "efeitos": {
@@ -3894,7 +3894,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: o retorno é o dia seguinte ao fim do atestado, 15/11. E se a folha já foi calculada, recalculamos",
+      "texto": "Não: o retorno é no dia seguinte ao fim do atestado, 15/11. Se a folha já foi calculada, recalculamos",
       "feedback": "Data de retorno = dia seguinte à data final do atestado. Lançou depois do cálculo? Recalcule.",
       "reacao": "15/11, anotado.",
       "efeitos": {
@@ -3906,7 +3906,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Pergunto ao contador e lançamos depois",
+      "texto": "Pergunto ao contador qual data usar e lançamos o afastamento depois que ele responder",
       "feedback": "É regra simples do cadastro de afastamento; dava para resolver agora.",
       "reacao": "Tá, eu pergunto.",
       "efeitos": {
@@ -3918,7 +3918,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim, retorno dia 14",
+      "texto": "Sim, o retorno é no próprio dia 14, que é a data final informada no atestado médico",
       "feedback": "Retorno é no dia seguinte ao fim do atestado; com 14/11 os dias saem errados.",
       "reacao": "Lançado!",
       "efeitos": {
@@ -3955,7 +3955,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Calculamos as férias e vemos se bate",
+      "texto": "Calculamos as férias agora e, se o valor não bater com o sistema antigo, revisamos as médias",
       "feedback": "Descobrir depois do cálculo gera retrabalho. Confira antes.",
       "reacao": "Calculando...",
       "efeitos": {
@@ -3967,7 +3967,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim, pode calcular direto",
+      "texto": "Sim: as médias vieram junto na importação do eSocial, então já dá para calcular as férias direto, sem precisar conferir nada",
       "feedback": "Médias não vêm do eSocial: as férias vão sair sem as médias.",
       "reacao": "Calculei!",
       "efeitos": {
@@ -3992,7 +3992,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Explico que centavos são normais por arredondamento ou divisor (30 x 31 dias). Se precisar do valor exato, usamos \"Informar médias manualmente\"",
+      "texto": "São centavos de arredondamento ou do divisor (30 x 31). Para valor exato, \"Informar médias manualmente\"",
       "feedback": "Diferença de centavos é arredondamento ou divisor. Para espelhar um valor já pago, informe as médias manualmente.",
       "reacao": "Ah, é o divisor. Faz sentido.",
       "efeitos": {
@@ -4004,7 +4004,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Recalculo várias vezes até bater",
+      "texto": "Recalculo as férias algumas vezes, conferindo os dados do cadastro, até o valor bater com o sistema antigo",
       "feedback": "Recalcular não muda o divisor. Explique a causa.",
       "reacao": "Continua igual...",
       "efeitos": {
@@ -4016,7 +4016,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Digo que é erro do sistema e abro chamado",
+      "texto": "Digo que é um erro de cálculo do sistema e abro um chamado no suporte para corrigirem",
       "feedback": "Não é erro: é arredondamento ou divisor, uma diferença conhecida.",
       "reacao": "Então tá errado mesmo!",
       "efeitos": {
@@ -4053,7 +4053,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Tentamos com o seu e vemos o que acontece",
+      "texto": "Tentamos primeiro com o seu login de contador e, se não funcionar, pedimos o do empregador",
       "feedback": "Bloqueia após 3 tentativas. A regra é conhecida.",
       "reacao": "Vamos tentar...",
       "efeitos": {
@@ -4065,7 +4065,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode usar o seu, e deixa o complemento em branco",
+      "texto": "Pode usar o seu login de contador, que tem acesso a todas as empresas, e o complemento do endereço pode ficar em branco por enquanto",
       "feedback": "Login errado e complemento vazio: dois erros garantidos.",
       "reacao": "Beleza!",
       "efeitos": {
@@ -4102,7 +4102,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Melhor nem simular, para não arriscar",
+      "texto": "Melhor nem simular por enquanto, para não arriscar mandar nada errado ao eSocial",
       "feedback": "Perde uma ferramenta segura e útil para o cliente.",
       "reacao": "Tá, não mexo.",
       "efeitos": {
@@ -4114,7 +4114,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Para testar, calculamos direto em Processos e depois excluímos",
+      "texto": "Para testar, calculamos direto em Processos e depois excluímos a rescisão, que não fica nenhum registro no sistema",
       "feedback": "Calcular a rescisão em Processos desliga o funcionário automaticamente.",
       "reacao": "Calculei aqui!",
       "efeitos": {
@@ -4311,7 +4311,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Abro chamado e seguimos com outro tópico",
+     "texto": "Abro um chamado para o suporte analisar o erro 723 e seguimos com outro tópico enquanto isso",
      "feedback": "É um erro conhecido, com solução rápida. Resolver ao vivo também ensina.",
      "reacao": "Tá, fico esperando o suporte.",
      "efeitos": {
@@ -4323,7 +4323,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Crio um novo cadastro do trabalhador com outra matrícula",
+     "texto": "Crio um novo cadastro do trabalhador com outra matrícula e reenviamos o evento, assim o painel fica verde ainda hoje",
      "feedback": "O eSocial aceita o mesmo CPF com código diferente: você acabou de duplicar o trabalhador no portal.",
      "reacao": "Foi! Mas agora tem dois dele...",
      "efeitos": {
@@ -4361,7 +4361,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Deixo tudo numa rotina automática e não confiro",
+      "texto": "Deixo tudo numa rotina automática mensal e não precisa mais conferir os envios",
       "feedback": "Rotina ajuda, mas o fechamento depende da validação dos anteriores. Conferir é parte do processo.",
       "reacao": "Tá, automático.",
       "efeitos": {
@@ -4373,7 +4373,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Mandamos S-1200, S-1210 e S-1299 todos juntos",
+      "texto": "Mandamos S-1200, S-1210 e S-1299 todos juntos, de uma vez, para fechar o mês mais rápido",
       "feedback": "O S-1299 só vai depois dos outros validados.",
       "reacao": "Mandei tudo!",
       "efeitos": {
@@ -4410,7 +4410,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Reenviamos para ver se sai verde",
+      "texto": "Reenviamos o fechamento para ver se ele sai verde desta vez, para ficar tudo certinho no painel do eSocial",
       "feedback": "Reenviar um fechamento já aceito pode dar \"Período já fechado\". Não precisa.",
       "reacao": "Reenviando...",
       "efeitos": {
@@ -4422,7 +4422,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Excluímos e refazemos o fechamento",
+      "texto": "Excluímos o fechamento e fazemos de novo, conferindo os eventos antes de reenviar",
       "feedback": "Era sucesso. Excluir gera retrabalho e risco.",
       "reacao": "Excluí.",
       "efeitos": {
@@ -4447,7 +4447,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Antes do fechamento: evita retrabalho. E diferença de base de IR, mesmo sem mexer na guia, afeta o extrator da DIRF",
+      "texto": "Antes do fechamento: evita retrabalho. E diferença de base de IR, mesmo sem mexer na guia, afeta a DIRF",
       "feedback": "Conferir antes do fechamento evita retrabalho. Divergências comuns vêm de rubrica sem incidência no sistema mas com incidência na natureza do eSocial.",
       "reacao": "Antes, então.",
       "efeitos": {
@@ -4459,7 +4459,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Depois, comparando Encargos > Apuração com o retorno do fechamento",
+      "texto": "Depois do fechamento, comparando Encargos > Apuração com o retorno do eSocial",
       "feedback": "É possível conferir depois, mas corrigir após o fechamento dá mais trabalho.",
       "reacao": "Tá, depois.",
       "efeitos": {
@@ -4471,7 +4471,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Não precisa conferir: o sistema manda certo",
+      "texto": "Não precisa conferir: o que o sistema calculou é exatamente o que vai para o eSocial, então está certo",
       "feedback": "Divergências de natureza e incidência acontecem. A conferência é obrigatória na rotina.",
       "reacao": "Ótimo!",
       "efeitos": {
@@ -4496,7 +4496,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: o sistema busca os débitos no e-CAC depois da transmissão. E a transmissão automática precisa estar marcada nos parâmetros",
+      "texto": "Não: o sistema busca os débitos no e-CAC depois da transmissão. E a transmissão automática fica marcada nos parâmetros",
       "feedback": "O DARF depende da DCTFWeb transmitida. Marcar só \"fechar\" nos parâmetros não transmite ao e-CAC.",
       "reacao": "Primeiro transmite, entendi.",
       "efeitos": {
@@ -4508,7 +4508,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Gero direto no e-CAC, à mão, para não ter problema",
+      "texto": "Gero o DARF direto no e-CAC, à mão, e depois transmitimos a DCTFWeb pelo Domínio",
       "feedback": "Funciona, mas perde a automação que o sistema oferece.",
       "reacao": "À mão, tá.",
       "efeitos": {
@@ -4520,7 +4520,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode: emite agora e transmite depois",
+      "texto": "Pode: emitimos o DARF agora pelo Domínio, para não perder o vencimento, e transmitimos a DCTFWeb depois, no fim do dia, sem problema",
       "feedback": "Sem transmissão não há débito para o DARF.",
       "reacao": "Vou emitir!",
       "efeitos": {
@@ -4545,7 +4545,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: o sistema precisa estar aberto e logado no horário (exceto Domínio Web, rotina 14). E separamos cálculo, S-1200/S-1210 e, depois, o S-1299",
+      "texto": "Não: o sistema precisa estar aberto e logado no horário (exceto Domínio Web). E o S-1299 vai numa rotina separada",
       "feedback": "Sem o sistema aberto a rotina não roda. Cálculo e envio na mesma rotina não é recomendado.",
       "reacao": "Vou deixar ligado então.",
       "efeitos": {
@@ -4557,7 +4557,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Pode: quando ligar, ele pergunta se quer executar",
+      "texto": "Pode: quando ligar o computador de manhã, o sistema pergunta se quer executar a rotina que ficou pendente da madrugada",
       "feedback": "É verdade que ele pergunta ao abrir, mas aí a rotina deixou de ser automática.",
       "reacao": "Tá, eu executo depois.",
       "efeitos": {
@@ -4569,7 +4569,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode desligar, e coloco cálculo e S-1299 na mesma rotina para ganhar tempo",
+      "texto": "Pode desligar, e coloco o cálculo e o S-1299 na mesma rotina para ganhar tempo",
       "feedback": "Duas armadilhas: sistema fechado não executa, e o S-1299 só vai depois da validação.",
       "reacao": "Agendado!",
       "efeitos": {
@@ -4606,7 +4606,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Ajusto os valores no Excel depois",
+      "texto": "Exporto o relatório para o Excel e ajusto os valores da provisão antes de mandar para o contador",
       "feedback": "Corrige o relatório, mas não a provisão no sistema.",
       "reacao": "Excel resolve...",
       "efeitos": {
@@ -4618,7 +4618,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Lanço a provisão direto na contabilidade, à mão",
+      "texto": "Lanço a provisão do mês direto na contabilidade, à mão, com o valor que ela calcular na planilha",
       "feedback": "Perde a integração e esconde o problema de origem.",
       "reacao": "Lançado.",
       "efeitos": {
@@ -4784,7 +4784,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Corrijo só o cadastro deste funcionário",
+     "texto": "Corrijo o sindicato só no cadastro deste funcionário e calculamos a rescisão dele agora",
      "feedback": "Resolve hoje, mas os outros empregados continuam no sindicato genérico.",
      "reacao": "Esse resolveu...",
      "efeitos": {
@@ -4796,7 +4796,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Calculamos a rescisão assim mesmo e ajustamos depois",
+     "texto": "Calculamos a rescisão assim mesmo, para não travar o desligamento do funcionário, e ajustamos o sindicato depois com calma",
      "feedback": "Rescisão com sindicato genérico sai com aviso, médias e verbas erradas.",
      "reacao": "Calculou... será que tá certo?",
      "efeitos": {
@@ -4822,7 +4822,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: sempre puxa a última folha calculada; só se informa o mês em retroativa. E salvamos local antes de copiar para a nuvem",
+      "texto": "Não: sempre puxa a última folha calculada; só se informa o mês em retroativa. E salvamos local antes da nuvem",
       "feedback": "A exportação usa a última folha calculada. Na unidade em nuvem pode demorar: salve local e copie depois.",
       "reacao": "Bem mais simples do que eu pensava.",
       "efeitos": {
@@ -4834,7 +4834,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Por garantia, informe sempre o mês",
+      "texto": "Por garantia, informe sempre o mês da competência, assim você tem certeza de qual folha está saindo no relatório",
       "feedback": "Não faz mal, mas é passo desnecessário.",
       "reacao": "Tá, informo.",
       "efeitos": {
@@ -4846,7 +4846,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim, e se esquecer sai em branco",
+      "texto": "Sim, todo mês informamos a competência, e se esquecer o relatório sai em branco",
       "feedback": "Informação inventada: o relatório puxa a última folha calculada.",
       "reacao": "Vou sempre lembrar então.",
       "efeitos": {
@@ -4871,7 +4871,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: usamos o dissídio coletivo, que passa pelas competências e lança a rubrica 19. E não executar se já cadastrou manualmente, para não duplicar",
+      "texto": "Usamos a rotina de dissídio coletivo, que lança a rubrica 19 nas competências. Se já lançou à mão, não executa",
       "feedback": "O dissídio recalcula automaticamente e lança a rubrica 19. Rubrica manual de CCT não é o caminho.",
       "reacao": "Automático? Melhor ainda.",
       "efeitos": {
@@ -4883,7 +4883,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Recalculo folha por folha à mão",
+      "texto": "Recalculo folha por folha à mão, com o percentual novo da convenção, desde a data-base até a competência atual",
       "feedback": "Dá muito trabalho e o sistema faz isso sozinho.",
       "reacao": "Vai demorar...",
       "efeitos": {
@@ -4895,7 +4895,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Lanço rubrica manual de CCT para todos",
+      "texto": "Lanço uma rubrica manual de CCT com a diferença para todos os empregados da convenção, de uma vez só, no mês atual",
       "feedback": "Rubrica manual de CCT não é o caminho. Use a rotina de dissídio.",
       "reacao": "Lançado para todos.",
       "efeitos": {
@@ -4920,7 +4920,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: traz percentual, piso e data-base. Estabilidade, PLR e médias são manuais. E ativamos só depois da primeira folha rodando",
+      "texto": "Não: traz percentual, piso e data-base. Estabilidade, PLR e médias são manuais. E ativamos depois da primeira folha",
       "feedback": "A atualização importa percentual, piso e data-base. Acordos coletivos não vêm.",
       "reacao": "Então o resto eu confiro.",
       "efeitos": {
@@ -4932,7 +4932,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Traz quase tudo, depois a gente vê",
+      "texto": "Traz quase tudo da convenção, e o que faltar a gente vai ajustando quando aparecer",
       "feedback": "Impreciso: o resto fica sem conferência.",
       "reacao": "Hum, ok.",
       "efeitos": {
@@ -4944,7 +4944,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Traz tudo, pode confiar",
+      "texto": "Traz tudo: percentual, piso, estabilidade, PLR e médias, então pode confiar e ativar hoje mesmo, antes da primeira folha",
       "feedback": "Só percentual, piso e data-base. O resto é manual.",
       "reacao": "Que maravilha!",
       "efeitos": {
@@ -4981,7 +4981,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Faço um por um, para garantir",
+      "texto": "Faço o reajuste um por um, nos 80 cadastros, para garantir que nenhum saia errado",
       "feedback": "Seguro, mas demorado. Teste em grupo pequeno e depois aplique a todos.",
       "reacao": "Um por um...",
       "efeitos": {
@@ -4993,7 +4993,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode fazer todos de uma vez",
+      "texto": "Pode fazer todos de uma vez, a alteração em grupo existe justamente para quem tem muitos funcionários",
       "feedback": "Se algo estiver errado, os 80 sobem errados ao eSocial.",
       "reacao": "Feito! 80 de uma vez.",
       "efeitos": {
@@ -5177,7 +5177,7 @@ window.CONTEUDO = {
    "opcoes": [
     {
      "nivel": "bom",
-     "texto": "Explico que o sistema lê só XML (pode ser zipado, mas solto, sem subpastas), deixo a exportação certa como tarefa e sigo com o que não depende das notas",
+     "texto": "Explico que o sistema lê só XML (pode ser zipado, mas sem subpastas), deixo a exportação como tarefa e sigo com outro tópico",
      "feedback": "O Domínio lê apenas XML, não PDF, e os arquivos precisam estar soltos no ZIP, sem subpastas. Explique, transforme em tarefa e siga com o que não depende das notas.",
      "reacao": "Entendi. Eu exporto os XMLs certinho e te mando.",
      "efeitos": {
@@ -5189,7 +5189,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Peço para o cliente procurar os XMLs agora, enquanto espero",
+     "texto": "Peço para o cliente procurar e exportar os XMLs agora, enquanto espero, e importamos assim que chegarem",
      "feedback": "Resolve, mas a sessão para. Melhor deixar como tarefa e adiantar outro tópico.",
      "reacao": "Peraí que eu vou achar...",
      "efeitos": {
@@ -5201,7 +5201,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Digitamos as notas manualmente ao vivo para não perder a sessão",
+     "texto": "Digitamos as notas manualmente ao vivo a partir dos DANFEs em PDF, assim o cliente não perde o conteúdo da sessão de hoje",
      "feedback": "Digitar à mão consome a sessão e ainda deixa de lado as regras do acumulador. O problema está no arquivo, não no sistema.",
      "reacao": "Digitar nota por nota?",
      "efeitos": {
@@ -5227,7 +5227,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Importo \"conforme cadastro de perfis\" e explico a diferença entre os perfis do Simples (1, 2, 7, 8, 14 e 15) antes de escolher",
+      "texto": "Importo \"conforme cadastro de perfis\" e explico a diferença entre os perfis do Simples (1, 2, 7, 8, 14 e 15) antes",
       "feedback": "O perfil traz a parametrização pronta e evita configurar empresa por empresa. A Grade pede explicar a diferença entre os perfis 1, 2, 7, 8, 14 e 15.",
       "reacao": "Então já vem tudo configurado? Isso eu não tinha.",
       "efeitos": {
@@ -5239,7 +5239,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Importo qualquer perfil do Simples e ajustamos depois",
+      "texto": "Importo um perfil qualquer do Simples para ganhar tempo e ajustamos os parâmetros depois",
       "feedback": "É rápido, mas sem explicar os perfis a chance de retrabalho é grande, e a Grade pede essa explicação.",
       "reacao": "E se eu escolher errado?",
       "efeitos": {
@@ -5251,7 +5251,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Configuro tudo manualmente, do jeito que ele fazia antes, para se sentir em casa",
+      "texto": "Configuro tudo manualmente, empresa por empresa, do jeito que ele fazia antes, para ele se sentir em casa",
       "feedback": "Repetir o processo manual desperdiça o principal ganho: o perfil já traz parâmetros, impostos e acumuladores.",
       "reacao": "Pois é... demorado igual.",
       "efeitos": {
@@ -5305,7 +5305,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não apaga as notas, só exclui o cálculo: refazemos a apuração. E, se já houver apuração, criamos nova vigência em vez de alterar",
+      "texto": "Não apaga as notas, só o cálculo: refazemos a apuração. E, se já houver apuração, criamos nova vigência",
       "feedback": "Mudar o período inicial não apaga notas. Com apurações feitas, o caminho é nova vigência.",
       "reacao": "Ufa, não perco as notas.",
       "efeitos": {
@@ -5317,7 +5317,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Melhor nunca mais mexer no parâmetro",
+      "texto": "Melhor nunca mais mexer no parâmetro depois de gravado, para não correr o risco de perder o movimento já lançado",
       "feedback": "Exagero: existe o jeito certo de mudar (nova vigência).",
       "reacao": "Não mexo mais, então.",
       "efeitos": {
@@ -5329,7 +5329,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim, apaga tudo: vamos refazer a empresa do zero",
+      "texto": "Sim, apaga todo o movimento: vamos ter que refazer a empresa do zero com o período certo",
       "feedback": "Informação errada que gera retrabalho enorme: notas não são apagadas.",
       "reacao": "Do zero?!",
       "efeitos": {
@@ -5366,7 +5366,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Mostro como digitar os 12 meses na mão, copiando do extrato",
+      "texto": "Mostro como digitar os 12 meses na mão, copiando os valores do extrato do Simples Nacional, mês a mês",
       "feedback": "É uma opção válida, mas importar do PGDAS (ou em lote, por PDF) é mais rápido. E vale reforçar que é só no primeiro mês.",
       "reacao": "Funciona, mas é bastante digitação.",
       "efeitos": {
@@ -5378,7 +5378,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim, todo mês confere e digita de novo",
+      "texto": "Sim, todo mês ele confere e digita a receita de novo, para o DAS sair certo",
       "feedback": "Errado: essa tela só é acessada no primeiro mês. Mexer de novo pode apagar valores e errar o DAS.",
       "reacao": "Então é trabalhoso...",
       "efeitos": {
@@ -5474,7 +5474,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Peço para não mexer em acumulador hoje",
+      "texto": "Peço para não mexer em acumulador hoje e anotamos para ver isso numa próxima sessão",
       "feedback": "Acumuladores são tópico obrigatório da Grade. Era a chance de ensinar a Nova Vigência na prática.",
       "reacao": "Mas tá errado...",
       "efeitos": {
@@ -5486,7 +5486,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Deixo editar a vigência atual, é mais rápido",
+      "texto": "Deixo editar a vigência atual e trocar o anexo, que é mais rápido e já resolve as próximas apurações do Simples",
       "feedback": "Armadilha! Alterar a vigência antiga reescreve a regra dos meses anteriores.",
       "reacao": "Pronto, resolvido.",
       "efeitos": {
@@ -5569,7 +5569,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Leio as advertências com o cliente, marco \"Todos\" e gravo. Se aparecer erro vermelho, anotamos, corrigimos e reimportamos",
+      "texto": "Leio as advertências com o cliente, marco \"Todos\" e gravo. Erro vermelho a gente anota, corrige e reimporta",
       "feedback": "Advertências (amarelo) não impedem a importação, mas precisam ser marcadas em \"Todos\". Sem isso as notas não são escrituradas e o faturamento não bate. Erros (vermelho) impedem a gravação.",
       "reacao": "Ah, então se eu não marcar, a nota nem entra?",
       "efeitos": {
@@ -5581,7 +5581,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Excluímos as notas com advertência e importamos depois",
+      "texto": "Excluímos as notas que vieram com advertência e importamos de novo depois de revisar",
       "feedback": "Retrabalho desnecessário: as advertências só precisam ser conferidas e marcadas.",
       "reacao": "Excluir tudo? Mas eu vou precisar delas.",
       "efeitos": {
@@ -5593,7 +5593,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode gravar direto, advertência é só um aviso",
+      "texto": "Pode gravar direto: advertência amarela é só um aviso e não impede a importação das notas, diferente do erro vermelho",
       "feedback": "Armadilha clássica: sem marcar as advertências, as notas não são escrituradas e, na apuração, o faturamento não bate.",
       "reacao": "Beleza, gravado!",
       "efeitos": {
@@ -5676,7 +5676,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: a exceção por fornecedor vale para TODA mercadoria dele. Para separar revenda de uso e consumo, usamos exceção por produto ou NCM",
+      "texto": "Não: a exceção por fornecedor vale para tudo dele. Para separar revenda de uso e consumo, a exceção é por produto",
       "feedback": "Exceção por fornecedor aplica uma regra única. Se ele vende revenda e uso/consumo, a separação é por produto/NCM.",
       "reacao": "Por produto, então. Faz sentido.",
       "efeitos": {
@@ -5688,7 +5688,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Ajusto as notas desse fornecedor à mão, todo mês",
+      "texto": "Ajusto as notas desse fornecedor à mão, todo mês, separando o que é revenda do que é uso e consumo",
       "feedback": "Funciona, mas a configuração existe justamente para não fazer isso todo mês.",
       "reacao": "Todo mês? Hum.",
       "efeitos": {
@@ -5700,7 +5700,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim: exceção por fornecedor resolve tudo",
+      "texto": "Sim: criamos uma exceção por fornecedor com a regra de revenda e as notas dele já ficam configuradas certinhas",
       "feedback": "Errado: todas as notas dele cairiam na mesma regra, revenda e uso/consumo juntos.",
       "reacao": "Criei a exceção!",
       "efeitos": {
@@ -5725,7 +5725,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Explico que é arredondamento: o Domínio arredonda para cima. Diferença maior aí sim é RBT12 ou data de início das atividades",
+      "texto": "É arredondamento: o Domínio arredonda para cima. Diferença maior aí sim é RBT12 ou data de início das atividades",
       "feedback": "1 centavo é arredondamento. Diferenças maiores costumam ser RBT12 incompleta ou data de início efetivo errada.",
       "reacao": "Centavo é arredondamento, beleza.",
       "efeitos": {
@@ -5737,7 +5737,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Recalculamos até bater",
+      "texto": "Recalculamos a apuração do mês e conferimos o faturamento até o valor do DAS bater com o PGDAS, centavo por centavo",
       "feedback": "Recalcular não muda o arredondamento.",
       "reacao": "Recalculando...",
       "efeitos": {
@@ -5749,7 +5749,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Ajustamos o valor da guia à mão",
+      "texto": "Ajustamos o valor da guia à mão para ficar igual ao PGDAS e emitimos",
       "feedback": "Esconde a causa quando a diferença for real.",
       "reacao": "Ajustei!",
       "efeitos": {
@@ -5786,7 +5786,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Comparo só o total com o PGDAS",
+      "texto": "Comparo o total do Domínio com o PGDAS: se o total bater, o anexo está certo",
       "feedback": "O total pode bater com anexo errado. A memória mostra a separação.",
       "reacao": "Total bateu...",
       "efeitos": {
@@ -5798,7 +5798,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Emito a guia e vejo se a Receita aceita",
+      "texto": "Emito a guia e vejo se a Receita aceita o pagamento: se não der erro, o anexo está certo",
       "feedback": "A Receita aceita valor errado; a conferência é sua.",
       "reacao": "Emitida!",
       "efeitos": {
@@ -5823,7 +5823,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Explico que o e-CAC pode bloquear robôs das 8h às 18h: emitimos depois das 18h, usamos o código de acesso ou limpamos os cookies na tela do DAS",
+      "texto": "O e-CAC bloqueia robôs das 8h às 18h: emitimos depois das 18h, com o código de acesso ou limpando os cookies",
       "feedback": "Bloqueio de robô é comum. Código de acesso é mais rápido que certificado. Há o botão Limpar Cookies na tela do DAS.",
       "reacao": "Código de acesso, vou cadastrar.",
       "efeitos": {
@@ -5835,7 +5835,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Emito a guia direto no portal, à mão",
+      "texto": "Emito a guia direto no portal do Simples, à mão, para não perder o vencimento",
       "feedback": "Funciona, mas perde a integração do sistema.",
       "reacao": "No portal, então.",
       "efeitos": {
@@ -5847,7 +5847,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Reinstalo o certificado digital",
+      "texto": "Reinstalo o certificado digital da empresa no computador, que provavelmente é a causa do erro de conexão com o e-CAC",
       "feedback": "Não é o certificado: é bloqueio do e-CAC.",
       "reacao": "Reinstalando...",
       "efeitos": {
@@ -6015,7 +6015,7 @@ window.CONTEUDO = {
    "opcoes": [
     {
      "nivel": "bom",
-     "texto": "Explico a causa (certificado vencido na aba Certificado da empresa), removemos e usamos a procuração. A troca do certificado fica como tarefa",
+     "texto": "Removemos o certificado vencido da aba Certificado da empresa e usamos a procuração. A troca do certificado fica como tarefa",
      "feedback": "\"Certificado expirado\" é certificado vencido no cadastro da empresa. Remover e usar a procuração destrava a baixa. E o e-CAC instável pede ir competência por competência.",
      "reacao": "Com a procuração foi! Ufa.",
      "efeitos": {
@@ -6027,7 +6027,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Fazemos as baixas manualmente, uma por uma",
+     "texto": "Fazemos as baixas manualmente, empresa por empresa, direto no portal, para ele não ficar com nenhuma guia pendente no dia de hoje",
      "feedback": "Funciona, mas é lento e a causa continua lá.",
      "reacao": "Trinta empresas à mão...",
      "efeitos": {
@@ -6039,7 +6039,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Passamos a sessão tentando renovar o certificado ao vivo",
+     "texto": "Passamos a sessão tentando renovar o certificado ao vivo com ele, para resolver de vez o problema",
      "feedback": "Problema técnico consumindo a sessão é a oportunidade nº 1. Contorne e registre a tarefa.",
      "reacao": "Já foi meia hora nisso...",
      "efeitos": {
@@ -6077,7 +6077,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Faço eu mesmo a correção, rapidinho",
+      "texto": "Faço eu mesmo a correção da nota, rapidinho, para ele não perder tempo com isso",
       "feedback": "Resolve a nota, mas ele não descobre o que errou.",
       "reacao": "Ah, foi rápido.",
       "efeitos": {
@@ -6089,7 +6089,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Digo que deve ter sido um erro do sistema",
+      "texto": "Digo que deve ter sido uma falha do sistema e que, reimportando a nota, ela volta para o relatório",
       "feedback": "Sem investigar, a dúvida volta no próximo mês.",
       "reacao": "Então não foi eu!",
       "efeitos": {
@@ -6126,7 +6126,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Excluo e lanço a nota à mão com a data certa",
+      "texto": "Excluo a nota e lanço de novo à mão, com a data de emissão correta",
       "feedback": "Lançar à mão diverge do XML.",
       "reacao": "À mão, então.",
       "efeitos": {
@@ -6138,7 +6138,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode alterar à vontade",
+      "texto": "Pode alterar a data de emissão na nota, que é só um campo do lançamento",
       "feedback": "A data de emissão é do XML e não deve ser alterada.",
       "reacao": "Alterei!",
       "efeitos": {
@@ -6175,7 +6175,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Contamos as notas uma a uma na listagem",
+      "texto": "Contamos as notas uma a uma na listagem e comparamos com a pasta de XMLs",
       "feedback": "Demorado e sem necessidade: o valor total já confere.",
       "reacao": "Uma, duas, três...",
       "efeitos": {
@@ -6187,7 +6187,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Digo que se importou sem erro, está tudo certo",
+      "texto": "Digo que, se a importação terminou sem nenhum erro na tela, todas as notas da pasta entraram e o mês está completo",
       "feedback": "Pode faltar XML na pasta (zip dentro de zip, arquivo corrompido). Sempre confira o total.",
       "reacao": "Então não preciso conferir!",
       "efeitos": {
@@ -6224,7 +6224,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Confiro só o total do DAS",
+      "texto": "Confiro só o total do DAS com o PGDAS, que é o que importa no fim do mês",
       "feedback": "O total pode bater com anexo trocado.",
       "reacao": "O total bateu...",
       "efeitos": {
@@ -6236,7 +6236,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Confio no acumulador e não confiro",
+      "texto": "Confio no acumulador: se ele foi configurado certo no início, cada nota cai sozinha no anexo certo",
       "feedback": "A conferência é parte da grade deste acompanhamento.",
       "reacao": "Confio!",
       "efeitos": {
@@ -6261,7 +6261,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: o Domínio gera o arquivo, a transmissão é pelo programa da SEFAZ. E a empresa precisa ter inscrição estadual cadastrada",
+      "texto": "Não: o Domínio gera o arquivo e a transmissão é pelo programa da SEFAZ. A empresa precisa de inscrição estadual",
       "feedback": "Só gera o arquivo. Não altere a extensão .txt ao renomear.",
       "reacao": "Gera aqui, transmite lá.",
       "efeitos": {
@@ -6273,7 +6273,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Mando o arquivo para o contador transmitir",
+      "texto": "Gero o arquivo e mando para o contador transmitir, sem entrar em detalhes",
       "feedback": "Também funciona, mas ele precisa saber que transmite fora do Domínio.",
       "reacao": "Mando pra ele.",
       "efeitos": {
@@ -6285,7 +6285,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim, transmite junto com a geração",
+      "texto": "Sim, o Domínio transmite a DeSTDA direto para a SEFAZ junto com a geração do arquivo, sem precisar de programa externo",
       "feedback": "Informação errada: a obrigação fica sem entrega.",
       "reacao": "Então já foi!",
       "efeitos": {
@@ -6310,7 +6310,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Consegue, se a receita bruta do ano estiver completa: preencher o ano todo na RBT12 é o que permite a DEFIS no ano seguinte",
+      "texto": "Consegue, desde que a receita bruta do ano esteja completa na RBT12, inclusive os meses antes do Domínio",
       "feedback": "Preencher o ano completo na RBT12 permite gerar a DEFIS. Sem os 12 meses, os valores saem incompletos.",
       "reacao": "Vou completar os meses.",
       "efeitos": {
@@ -6322,7 +6322,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Fazemos a DEFIS direto no portal este ano",
+      "texto": "Este ano fazemos a DEFIS direto no portal e no ano que vem passamos para o Domínio",
       "feedback": "É uma saída, mas completar a RBT12 resolve pelo Domínio.",
       "reacao": "No portal, então.",
       "efeitos": {
@@ -6334,7 +6334,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Gera normalmente com o que tiver",
+      "texto": "Gera normalmente com os meses que tiver no Domínio, os anteriores não fazem falta",
       "feedback": "Sai incompleta sem os meses anteriores.",
       "reacao": "Gerada!",
       "efeitos": {
@@ -6359,7 +6359,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: o parcelamento é negociado no e-CAC. O Domínio controla e gera as guias das parcelas, e o faturamento no Domínio precisa bater com a Receita",
+      "texto": "O parcelamento é negociado no e-CAC. O Domínio controla e gera as guias das parcelas já negociadas",
       "feedback": "Parcelamento é feito na Receita; o sistema controla as parcelas já negociadas.",
       "reacao": "Negocia lá, controla aqui.",
       "efeitos": {
@@ -6371,7 +6371,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Controlamos as parcelas numa planilha",
+      "texto": "Controlamos as parcelas numa planilha à parte e emitimos as guias no e-CAC",
       "feedback": "Perde o controle integrado.",
       "reacao": "Planilha...",
       "efeitos": {
@@ -6383,7 +6383,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim, ele negocia com a Receita",
+      "texto": "Sim, o Domínio faz o pedido de parcelamento direto com a Receita e já gera as guias de todas as parcelas",
       "feedback": "Informação errada.",
       "reacao": "Que prático!",
       "efeitos": {
@@ -6420,7 +6420,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Criamos uma rotina nova para cada empresa",
+      "texto": "Criamos uma rotina nova só para essa empresa, separada das outras",
       "feedback": "Desnecessário: basta incluir na aba Empresas.",
       "reacao": "Uma por empresa...",
       "efeitos": {
@@ -6432,7 +6432,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim, entra automaticamente",
+      "texto": "Sim, toda empresa nova entra automaticamente na rotina de importação",
       "feedback": "Empresa nova fica sem importação até ser incluída.",
       "reacao": "Ótimo, nem preciso fazer nada!",
       "efeitos": {
@@ -6621,7 +6621,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Lanço o PIS e a COFINS à mão em outros lançamentos",
+     "texto": "Lanço o PIS e a COFINS à mão, em outros lançamentos, calculando sobre o faturamento do mês, para fechar a apuração de hoje",
      "feedback": "Resolve o mês, mas os próximos saem zerados de novo.",
      "reacao": "À mão de novo no mês que vem?",
      "efeitos": {
@@ -6633,7 +6633,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Digo que o Presumido não paga PIS e COFINS sobre essas vendas",
+     "texto": "Explico que no Presumido essas vendas não pagam PIS e COFINS, então o resultado da apuração está correto",
      "feedback": "Afirmação errada e perigosa: o problema é de configuração.",
      "reacao": "Que ótimo! Economia!",
      "efeitos": {
@@ -6671,7 +6671,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Escolho o primeiro e ajustamos depois",
+      "texto": "Escolho o primeiro perfil do Presumido da lista e ajustamos os parâmetros depois",
       "feedback": "Rápido, mas aumenta o retrabalho de parâmetros e acumuladores.",
       "reacao": "Tá...",
       "efeitos": {
@@ -6683,7 +6683,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Escolho um perfil do Simples, que é mais completo",
+      "texto": "Escolho um perfil do Simples, que é mais completo, e depois mudamos o regime para Lucro Presumido nos parâmetros",
       "feedback": "Perfil de outro regime traz parametrização errada.",
       "reacao": "Ok!",
       "efeitos": {
@@ -6737,7 +6737,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Criamos acumuladores diferentes (copiando e alterando os percentuais), um para cada presunção",
+      "texto": "Criamos um acumulador para cada presunção, copiando o existente e alterando o percentual",
       "feedback": "Apuração com presunções diferentes se divide por acumulador. A majoração de 10% acima de R$ 60 mil/trimestre é automática.",
       "reacao": "Um acumulador para cada. Claro!",
       "efeitos": {
@@ -6749,7 +6749,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Lanço tudo num acumulador e ajusto a diferença à mão",
+      "texto": "Lanço tudo num acumulador só e ajusto a diferença de presunção à mão na apuração",
       "feedback": "Ajuste manual todo mês e risco de erro.",
       "reacao": "Ajuste todo mês...",
       "efeitos": {
@@ -6761,7 +6761,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Uso a média dos percentuais num acumulador só",
+      "texto": "Uso a média dos dois percentuais num acumulador só, que no fim do mês dá o mesmo resultado de imposto",
       "feedback": "Presunção errada é imposto errado.",
       "reacao": "Média, resolvido!",
       "efeitos": {
@@ -6798,7 +6798,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Separo tudo e importo um tipo por vez, sempre",
+      "texto": "Separo e importo um tipo por vez, sempre: primeiro entradas e depois saídas",
       "feedback": "Funciona, mas é mais lento sem necessidade.",
       "reacao": "Um por vez...",
       "efeitos": {
@@ -6810,7 +6810,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Importo junto e gravo sem olhar as advertências",
+      "texto": "Importo entradas e saídas juntas e gravo direto, sem olhar as advertências, para ganhar tempo na sessão de hoje",
       "feedback": "Notas com advertência não marcada não são escrituradas.",
       "reacao": "Gravado!",
       "efeitos": {
@@ -6835,7 +6835,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: a exceção por fornecedor vale para TODA mercadoria dele. Para separar revenda de uso e consumo, usamos exceção por produto ou NCM",
+      "texto": "Não: a exceção por fornecedor vale para tudo dele. Para separar revenda de uso e consumo, a exceção é por produto",
       "feedback": "Exceção por fornecedor aplica uma regra única. Se ele vende revenda e uso/consumo, a separação é por produto/NCM.",
       "reacao": "Por produto, então. Faz sentido.",
       "efeitos": {
@@ -6847,7 +6847,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Ajusto as notas desse fornecedor à mão, todo mês",
+      "texto": "Ajusto as notas desse fornecedor à mão, todo mês, separando o que é revenda do que é uso e consumo",
       "feedback": "Funciona, mas a configuração existe justamente para não fazer isso todo mês.",
       "reacao": "Todo mês? Hum.",
       "efeitos": {
@@ -6859,7 +6859,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim: exceção por fornecedor resolve tudo",
+      "texto": "Sim: criamos uma exceção por fornecedor com a regra de revenda e as notas dele já ficam configuradas certinhas",
       "feedback": "Errado: todas as notas dele cairiam na mesma regra, revenda e uso/consumo juntos.",
       "reacao": "Criei a exceção!",
       "efeitos": {
@@ -6884,7 +6884,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Explico que no Domínio PIS e COFINS saem em guias separadas. E a Receita bloqueia acesso automático antes das 18h, então emitimos depois disso",
+      "texto": "No Domínio PIS e COFINS saem em guias separadas. E a Receita bloqueia acesso automático antes das 18h",
       "feedback": "Guias separadas para PIS e COFINS é o comportamento do Domínio. A Receita bloqueia acesso robotizado antes das 18h.",
       "reacao": "Separadas, anotado.",
       "efeitos": {
@@ -6896,7 +6896,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Somo as duas à mão e emito uma guia no site",
+      "texto": "Somo os dois valores e emitimos uma guia única direto no site da Receita",
       "feedback": "Gera retrabalho e risco de erro de código de receita.",
       "reacao": "Vou somar aqui...",
       "efeitos": {
@@ -6908,7 +6908,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Digo que está faltando configuração e abro chamado",
+      "texto": "Digo que está faltando alguma configuração de guia nos parâmetros e abro um chamado no suporte",
       "feedback": "Não é erro: no Domínio as guias são separadas.",
       "reacao": "Então tá quebrado?",
       "efeitos": {
@@ -7072,7 +7072,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Edito o arquivo .txt no bloco de notas e corrijo o telefone",
+     "texto": "Edito o arquivo .txt no bloco de notas, corrijo o telefone do responsável com DDD e validamos de novo no PVA, que resolve na hora",
      "feedback": "Funciona uma vez, mas o erro volta todo mês.",
      "reacao": "Corrigi no arquivo...",
      "efeitos": {
@@ -7084,7 +7084,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Abro chamado e deixamos os informativos para outra sessão",
+     "texto": "Abro um chamado sobre o validador e deixamos os informativos para outra sessão, para não perder tempo",
      "feedback": "Erro simples de cadastro: dava para resolver em um minuto e seguir com a grade.",
      "reacao": "Mais uma coisa pendente...",
      "efeitos": {
@@ -7122,7 +7122,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Marco e vemos no relatório se ficou certo",
+      "texto": "Marco a dedução para todas as notas e conferimos no relatório de apuração se o valor ficou certo",
       "feedback": "O relatório vai mostrar, mas a conferência dos XMLs vem antes.",
       "reacao": "Marcado...",
       "efeitos": {
@@ -7134,7 +7134,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Marco para todas, é sempre vantagem",
+      "texto": "Marco para todas as notas, porque tirar o ICMS da base sempre reduz o imposto",
       "feedback": "Se o XML já vem deduzido, a dedução duplica.",
       "reacao": "Mais desconto, ótimo!",
       "efeitos": {
@@ -7171,7 +7171,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Contamos as notas uma a uma na listagem",
+      "texto": "Contamos as notas uma a uma na listagem e comparamos com a pasta de XMLs",
       "feedback": "Demorado e sem necessidade: o valor total já confere.",
       "reacao": "Uma, duas, três...",
       "efeitos": {
@@ -7183,7 +7183,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Digo que se importou sem erro, está tudo certo",
+      "texto": "Digo que, se a importação terminou sem nenhum erro na tela, todas as notas da pasta entraram e o mês está completo",
       "feedback": "Pode faltar XML na pasta (zip dentro de zip, arquivo corrompido). Sempre confira o total.",
       "reacao": "Então não preciso conferir!",
       "efeitos": {
@@ -7220,7 +7220,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Reapuramos o mês para ver se aparece",
+      "texto": "Reapuramos janeiro para ver se o IRPJ e a CSLL aparecem no demonstrativo",
       "feedback": "Reapurar não muda a regra: aparecem no fim do trimestre.",
       "reacao": "Reapurando...",
       "efeitos": {
@@ -7232,7 +7232,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Cadastramos os impostos de novo no parâmetro",
+      "texto": "Cadastramos o IRPJ e a CSLL de novo nos parâmetros de impostos, porque devem ter se perdido na importação do perfil",
       "feedback": "Desnecessário e arriscado: o comportamento é normal.",
       "reacao": "Cadastrado de novo!",
       "efeitos": {
@@ -7269,7 +7269,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Ignoramos: deixa ele voltar invalidado",
+      "texto": "Ignoramos: o R-1000 volta invalidado, mas os outros eventos do Reinf seguem normalmente todo mês",
       "feedback": "Funciona, mas o erro recorrente confunde o cliente todo mês.",
       "reacao": "Vou ignorar então.",
       "efeitos": {
@@ -7281,7 +7281,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Excluímos o cadastro da empresa no Reinf e mandamos de novo",
+      "texto": "Excluímos o cadastro da empresa no Reinf e mandamos o R-1000 de novo, do zero, com os dados conferidos",
       "feedback": "Não resolve: o evento já existe no e-CAC.",
       "reacao": "Excluí...",
       "efeitos": {
@@ -7306,7 +7306,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Primeiro: ele só é gerado após a apuração. Renomeamos o arquivo, validamos no PVA atualizado e conferimos se o ambiente está como oficial nos parâmetros",
+      "texto": "Antes, renomeamos o arquivo, validamos no PVA atualizado e conferimos se o ambiente está como oficial",
       "feedback": "O sistema salva com nome genérico (renomeie para não sobrescrever). PVA desatualizado dá erro. Ambiente de teste faz o arquivo subir sem aparecer no e-CAC.",
       "reacao": "Ambiente oficial! Ainda bem.",
       "efeitos": {
@@ -7318,7 +7318,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Transmito e vemos se o PVA reclama",
+      "texto": "Transmito pelo PVA e, se ele reclamar de alguma coisa no arquivo, corrigimos no Domínio e transmitimos de novo",
       "feedback": "O PVA valida, mas ambiente de teste e nome genérico passam despercebidos.",
       "reacao": "Vamos ver...",
       "efeitos": {
@@ -7330,7 +7330,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode transmitir direto",
+      "texto": "Pode transmitir direto: se o Domínio gerou o SPED sem nenhum erro, o arquivo já está pronto para o PVA",
       "feedback": "Sem conferir ambiente e versão do PVA, o arquivo pode subir e não aparecer no e-CAC.",
       "reacao": "Transmitido!",
       "efeitos": {
@@ -7355,7 +7355,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: o sistema gera a partir do movimento. Configuramos imóveis e contratos (dá para importar por planilha) e excluímos a parte manual para não duplicar",
+      "texto": "O sistema gera a partir do movimento: cadastramos imóveis e contratos e tiramos os totais digitados à mão",
       "feedback": "Apuração \"por fora\" duplica com a gerada pelo sistema. A soma das áreas das unidades precisa fechar com a área total.",
       "reacao": "Planilha de imóveis, beleza.",
       "efeitos": {
@@ -7367,7 +7367,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Continuamos digitando este ano e mudamos no próximo",
+      "texto": "Continuamos digitando os totais este ano, como ela já conhece, e passamos a gerar pelo sistema no ano que vem",
       "feedback": "Possível, mas perde a automação. E a coleta de dados deve ser antecipada.",
       "reacao": "Ano que vem, então.",
       "efeitos": {
@@ -7379,7 +7379,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode manter os totais digitados e também gerar pelo sistema",
+      "texto": "Pode manter os totais digitados como sempre fez e também gerar pelo sistema, um complementa o outro",
       "feedback": "Duplica as informações na declaração.",
       "reacao": "Os dois, então!",
       "efeitos": {
@@ -7404,7 +7404,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Sim: basta ativar que apura automaticamente. E conferimos o CRC do contador no formato \"SP123456/O-0\"",
+      "texto": "Sim: ao ativar, ela apura as notas já lançadas. E conferimos o CRC do contador no formato SP123456/O-0",
       "feedback": "Ativar a DMED já apura o que foi lançado. Se mudar a vigência para data antiga, refazer a apuração. O CRC tem formato próprio.",
       "reacao": "Então é só ativar. Ótimo.",
       "efeitos": {
@@ -7416,7 +7416,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Relançamos as notas para garantir",
+      "texto": "Relançamos as notas do mês depois de ativar, para garantir que entrem na DMED",
       "feedback": "Retrabalho: as notas já são consideradas.",
       "reacao": "Relançar tudo?",
       "efeitos": {
@@ -7428,7 +7428,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Não: só pega notas lançadas depois de ativar",
+      "texto": "Não: a DMED só considera as notas lançadas depois da ativação, as anteriores ficam de fora",
       "feedback": "Errado: ativar já apura automaticamente as notas lançadas.",
       "reacao": "Então perdi as antigas...",
       "efeitos": {
@@ -7603,7 +7603,7 @@ window.CONTEUDO = {
    "opcoes": [
     {
      "nivel": "bom",
-     "texto": "Explico a causa: o código de histórico do acumulador não existe. Conferimos em Arquivos > Históricos, selecionamos com F2 no acumulador e regeramos",
+     "texto": "O código de histórico do acumulador não existe: conferimos em Arquivos > Históricos, ajustamos o acumulador e regeramos",
      "feedback": "Histórico inexistente impede o lançamento. Corrigir no acumulador e regerar resolve.",
      "reacao": "Era o histórico. Integrou!",
      "efeitos": {
@@ -7615,7 +7615,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Lanço as notas direto na contabilidade, à mão",
+     "texto": "Lanço as notas direto na contabilidade, à mão, para o contador não ficar esperando o fechamento do mês",
      "feedback": "Resolve o mês, mas a integração continua quebrada.",
      "reacao": "À mão de novo...",
      "efeitos": {
@@ -7627,7 +7627,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Desmarco a integração contábil desse acumulador",
+     "texto": "Desmarco a integração contábil desse acumulador para o erro parar de aparecer e seguimos com a sessão, o contador lança o resto",
      "feedback": "Some o erro e somem os lançamentos: a contabilidade fica sem as notas.",
      "reacao": "Sumiu o erro!",
      "efeitos": {
@@ -7665,7 +7665,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Configuro só quando a apuração der diferença",
+      "texto": "Configuro os produtos novos só quando a apuração der alguma diferença",
       "feedback": "Descobrir na apuração gera retrabalho.",
       "reacao": "Quando der erro eu vejo.",
       "efeitos": {
@@ -7677,7 +7677,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim: depois da primeira vez fica automático",
+      "texto": "Sim: depois da primeira configuração, os produtos novos já entram configurados com os mesmos dados de PIS e COFINS do mês",
       "feedback": "Produtos novos chegam sem configuração e ficam fora da apuração.",
       "reacao": "Que maravilha!",
       "efeitos": {
@@ -7702,7 +7702,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Explico que esse utilitário é para quando o parâmetro está no cálculo simplificado por nota, que lê do acumulador. No completo, o mapeamento é por NCM",
+      "texto": "O utilitário é para quando o parâmetro está no cálculo simplificado por nota, que lê do acumulador. No completo, é por NCM",
       "feedback": "Simplificado por nota lê do acumulador; o completo exige mapeamento de NCMs. A grade diferencia os dois casos.",
       "reacao": "Depende do parâmetro. Entendi.",
       "efeitos": {
@@ -7714,7 +7714,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Altero só as notas com diferença",
+      "texto": "Altero só as notas em que o PIS e a COFINS deram diferença na apuração do mês",
       "feedback": "Sem entender o motivo, o problema se repete.",
       "reacao": "Só essas, então.",
       "efeitos": {
@@ -7726,7 +7726,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Altero todas as notas sempre, por garantia",
+      "texto": "Altero o PIS e a COFINS de todas as notas sempre, por garantia, mesmo com o parâmetro certo, para não ter nenhuma diferença",
       "feedback": "Trabalho desnecessário e risco de erro.",
       "reacao": "Todas!",
       "efeitos": {
@@ -7751,7 +7751,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Altero, mas ajustando também os itens (estoque), para não divergir no SPED. Em lote, uso o utilitário de alterar impostos",
+      "texto": "Altero a capa e também os itens, para não divergir no SPED. Em lote, uso o utilitário de alterar impostos",
       "feedback": "Alterar o ICMS só na capa diverge capa x itens no SPED.",
       "reacao": "Capa e itens. Entendi.",
       "efeitos": {
@@ -7763,7 +7763,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Excluo a nota e digito tudo à mão",
+      "texto": "Excluo a nota e digito tudo de novo à mão, item por item, com o ICMS correto destacado",
       "feedback": "Retrabalho e risco de erro.",
       "reacao": "Digitar tudo de novo...",
       "efeitos": {
@@ -7775,7 +7775,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Altero só na capa, que é o que aparece",
+      "texto": "Altero só na capa da nota, que é o valor que vai para a apuração do ICMS e para a guia do mês, e o resto fica como está",
       "feedback": "A capa diverge dos itens e o SPED acusa.",
       "reacao": "Pronto, alterado!",
       "efeitos": {
@@ -7812,7 +7812,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Excluo a nota e lanço manualmente com a data certa",
+      "texto": "Excluo a nota e lanço manualmente com a data de emissão certa",
       "feedback": "Lançar à mão diverge do XML oficial.",
       "reacao": "Lanço à mão então.",
       "efeitos": {
@@ -7824,7 +7824,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode alterar a data de emissão",
+      "texto": "Pode alterar a data de emissão na nota, que é só mais um campo do lançamento fiscal",
       "feedback": "A data de emissão vem do XML e não deve ser alterada.",
       "reacao": "Alterei!",
       "efeitos": {
@@ -7861,7 +7861,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Baixamos nos dois e conferimos o balancete depois",
+      "texto": "Baixamos nos dois lugares e conferimos o balancete no fim do mês para ver se ficou tudo certo",
       "feedback": "A conferência vai mostrar a duplicidade, mas o retrabalho já aconteceu.",
       "reacao": "Depois eu confiro.",
       "efeitos": {
@@ -7873,7 +7873,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode: quanto mais baixa, mais controle",
+      "texto": "Pode: baixar nos dois lugares dá mais controle sobre o que foi pago",
       "feedback": "Duplica o pagamento na contabilidade.",
       "reacao": "Ótimo!",
       "efeitos": {
@@ -7898,7 +7898,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: o parcelamento é feito no e-CAC. O Domínio controla e gera as guias das parcelas já negociadas, desde que o período esteja calculado no sistema",
+      "texto": "O parcelamento é feito no e-CAC. O Domínio controla e gera as guias das parcelas já negociadas",
       "feedback": "Parcelamento antigo, de período não calculado no Domínio, não vincula. Segunda e terceira parcelas só após virar o mês (Selic).",
       "reacao": "Negocia lá, controla aqui.",
       "efeitos": {
@@ -7910,7 +7910,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Fazemos tudo pelo e-CAC e esquecemos o Domínio",
+      "texto": "Fazemos tudo pelo e-CAC, do pedido às guias das parcelas, e deixamos o Domínio de fora desse processo",
       "feedback": "Perde o controle das parcelas e das guias.",
       "reacao": "Só no e-CAC...",
       "efeitos": {
@@ -7922,7 +7922,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim: ele negocia direto com a Receita",
+      "texto": "Sim: o Domínio faz o pedido de parcelamento direto com a Receita e já controla as parcelas",
       "feedback": "O parcelamento é no e-CAC.",
       "reacao": "Que prático!",
       "efeitos": {
@@ -7947,7 +7947,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Uma rotina para cada tipo (entrada, saída, cancelada, NFC, CT-e, serviços). E o computador fica ligado, logado e com o Domínio aberto no horário",
+      "texto": "Uma rotina para cada tipo de nota, com o computador ligado e o Domínio aberto e logado no horário",
       "feedback": "Misturar tipos na mesma rotina não é recomendado. Sem o Domínio aberto no horário, nada roda.",
       "reacao": "Uma por tipo. Beleza.",
       "efeitos": {
@@ -7959,7 +7959,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Importamos à mão mesmo, sem rotina",
+      "texto": "Importamos à mão mesmo, sem rotina, para ele ter controle de cada importação e conferir na hora",
       "feedback": "Perde a automação que o tópico ensina.",
       "reacao": "Manual de novo...",
       "efeitos": {
@@ -7971,7 +7971,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Uma rotina só, para tudo",
+      "texto": "Uma rotina só, com todos os tipos de nota marcados, para ficar mais simples de acompanhar e manter",
       "feedback": "Misturar tipos gera falhas de importação.",
       "reacao": "Uma rotina, prontinho!",
       "efeitos": {
@@ -8134,7 +8134,7 @@ window.CONTEUDO = {
    "opcoes": [
     {
      "nivel": "bom",
-     "texto": "Explico: no Lucro Real o método é não cumulativo e os produtos precisam de CST. Listamos sem filtro, configuramos entrada e saída e reapuramos",
+     "texto": "No Lucro Real os produtos precisam de CST não cumulativo: listamos sem filtro, configuramos entrada e saída e reapuramos",
      "feedback": "A importação não traz os valores corretos no Lucro Real: produto sem CST trava a apuração. Configure e reapure.",
      "reacao": "Configurado! Apurou.",
      "efeitos": {
@@ -8146,7 +8146,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Apuramos só os outros impostos e deixamos PIS e COFINS para depois",
+     "texto": "Apuramos só os outros impostos agora e deixamos PIS e COFINS para depois que revisarmos os produtos",
      "feedback": "Contorna, mas o principal do Lucro Real fica pendente.",
      "reacao": "Fica para depois...",
      "efeitos": {
@@ -8158,7 +8158,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Mudo o regime para cumulativo, só para apurar",
+     "texto": "Altero o regime de PIS e COFINS para cumulativo, só para conseguir apurar hoje, e voltamos para não cumulativo no mês que vem",
      "feedback": "Lucro Real é obrigatoriamente não cumulativo: imposto errado.",
      "reacao": "Apurou!",
      "efeitos": {
@@ -8196,7 +8196,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Importo o primeiro da lista e ajustamos depois",
+      "texto": "Importo o primeiro perfil do Lucro Real da lista e ajustamos os parâmetros depois",
       "feedback": "Rápido, mas gera retrabalho.",
       "reacao": "Tá...",
       "efeitos": {
@@ -8208,7 +8208,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Importo um perfil de Presumido e trocamos o regime",
+      "texto": "Importo um perfil do Presumido, que é bem parecido com o Real, e trocamos o regime da empresa depois nos parâmetros",
       "feedback": "Parametrização de outro regime traz erros em cadeia.",
       "reacao": "Ok!",
       "efeitos": {
@@ -8262,7 +8262,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não apaga as notas, só exclui o cálculo: refazemos a apuração. Mudança futura com apuração feita vira nova vigência",
+      "texto": "Não apaga as notas, só o cálculo: refazemos a apuração. Se já houver apuração, criamos nova vigência",
       "feedback": "Notas ficam; o cálculo é refeito.",
       "reacao": "Ufa!",
       "efeitos": {
@@ -8274,7 +8274,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Melhor não mexer mais",
+      "texto": "Melhor não mexer mais no período inicial depois de gravado, para não correr risco",
       "feedback": "Existe o jeito certo: nova vigência.",
       "reacao": "Não mexo.",
       "efeitos": {
@@ -8286,7 +8286,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Perde tudo, vamos refazer",
+      "texto": "Perde tudo: vamos ter que excluir as notas importadas e refazer a empresa com o período inicial certo",
       "feedback": "Errado: só o cálculo é excluído.",
       "reacao": "Refazer?!",
       "efeitos": {
@@ -8311,7 +8311,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: a captura é a partir da ativação (com 60 a 90 dias retroativos, conforme a Sefaz). O que for anterior importamos pelos XMLs",
+      "texto": "Ela captura a partir da ativação (60 a 90 dias retroativos, conforme a Sefaz). O resto, importamos por XML",
       "feedback": "SIEG/API só capturam notas a partir da ativação, com um retroativo curto definido pela Sefaz. O resto vem por XML manual.",
       "reacao": "Retroativo por XML. Ok.",
       "efeitos": {
@@ -8323,7 +8323,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Digitamos as notas antigas à mão",
+      "texto": "Digitamos as notas antigas à mão e deixamos a busca automática para as novas",
       "feedback": "Desnecessário: os XMLs resolvem.",
       "reacao": "À mão...",
       "efeitos": {
@@ -8335,7 +8335,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pega tudo, desde sempre",
+      "texto": "Pega tudo: a busca automática traz todas as notas da empresa direto da Sefaz, desde o início das atividades",
       "feedback": "Os meses anteriores ficam sem notas.",
       "reacao": "Perfeito!",
       "efeitos": {
@@ -8372,7 +8372,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Excluo os duplicados todo mês",
+      "texto": "Excluo os produtos duplicados todo mês, depois de cada importação",
       "feedback": "Trata o sintoma; a causa continua.",
       "reacao": "Todo mês...",
       "efeitos": {
@@ -8384,7 +8384,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Desligo o cadastro automático de produtos",
+      "texto": "Desligo o cadastro automático de produtos na importação e cadastramos cada produto à mão",
       "feedback": "Perde a automação e o PIS/COFINS fica sem base.",
       "reacao": "Desliguei!",
       "efeitos": {
@@ -8409,7 +8409,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Explico que no Domínio PIS e COFINS saem em guias separadas. E a Receita bloqueia acesso automático antes das 18h, então emitimos depois disso",
+      "texto": "No Domínio PIS e COFINS saem em guias separadas. E a Receita bloqueia acesso automático antes das 18h",
       "feedback": "Guias separadas para PIS e COFINS é o comportamento do Domínio. A Receita bloqueia acesso robotizado antes das 18h.",
       "reacao": "Separadas, anotado.",
       "efeitos": {
@@ -8421,7 +8421,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Somo as duas à mão e emito uma guia no site",
+      "texto": "Somo os dois valores e emitimos uma guia única direto no site da Receita",
       "feedback": "Gera retrabalho e risco de erro de código de receita.",
       "reacao": "Vou somar aqui...",
       "efeitos": {
@@ -8433,7 +8433,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Digo que está faltando configuração e abro chamado",
+      "texto": "Digo que está faltando alguma configuração de guia nos parâmetros e abro um chamado no suporte",
       "feedback": "Não é erro: no Domínio as guias são separadas.",
       "reacao": "Então tá quebrado?",
       "efeitos": {
@@ -8458,7 +8458,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: a exceção por fornecedor vale para TODA mercadoria dele. Para separar revenda de uso e consumo, usamos exceção por produto ou NCM",
+      "texto": "Não: a exceção por fornecedor vale para tudo dele. Para separar revenda de uso e consumo, a exceção é por produto",
       "feedback": "Exceção por fornecedor aplica uma regra única. Se ele vende revenda e uso/consumo, a separação é por produto/NCM.",
       "reacao": "Por produto, então. Faz sentido.",
       "efeitos": {
@@ -8470,7 +8470,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Ajusto as notas desse fornecedor à mão, todo mês",
+      "texto": "Ajusto as notas desse fornecedor à mão, todo mês, separando o que é revenda do que é uso e consumo",
       "feedback": "Funciona, mas a configuração existe justamente para não fazer isso todo mês.",
       "reacao": "Todo mês? Hum.",
       "efeitos": {
@@ -8482,7 +8482,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim: exceção por fornecedor resolve tudo",
+      "texto": "Sim: criamos uma exceção por fornecedor com a regra de revenda e as notas dele já ficam configuradas certinhas",
       "feedback": "Errado: todas as notas dele cairiam na mesma regra, revenda e uso/consumo juntos.",
       "reacao": "Criei a exceção!",
       "efeitos": {
@@ -8626,7 +8626,7 @@ window.CONTEUDO = {
    "opcoes": [
     {
      "nivel": "bom",
-     "texto": "Explico que a empresa está com IPI no parâmetro sem ser contribuinte. Excluímos os registros do Bloco E, ajustamos o parâmetro e geramos de novo",
+     "texto": "A empresa está com IPI no parâmetro sem ser contribuinte: excluímos os registros do Bloco E, ajustamos o parâmetro e geramos de novo",
      "feedback": "O erro aparece quando há IPI no parâmetro de empresa não contribuinte.",
      "reacao": "Gerou e validou!",
      "efeitos": {
@@ -8638,7 +8638,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Apago os registros de IPI direto no arquivo .txt",
+     "texto": "Apago os registros de IPI direto no arquivo .txt, valido de novo no PVA e transmitimos este mês",
      "feedback": "Valida este mês, mas o parâmetro continua errado.",
      "reacao": "Apaguei no arquivo...",
      "efeitos": {
@@ -8650,7 +8650,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Transmitimos com o erro mesmo",
+     "texto": "Transmitimos assim mesmo e respondemos à advertência depois, já que a empresa não tem IPI a recolher e o valor do imposto não muda nada",
      "feedback": "O PVA não transmite arquivo com erro.",
      "reacao": "Não foi...",
      "efeitos": {
@@ -8676,7 +8676,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Configuro o CST por produto: insumo com CST 50 na entrada (com crédito) e uso e consumo com CST 70/98 (sem crédito)",
+      "texto": "Configuro o CST por produto: insumo com CST 50 na entrada (com crédito) e uso e consumo com CST 70 ou 98",
       "feedback": "No não cumulativo o crédito depende do CST do produto. A importação sozinha não traz os valores corretos.",
       "reacao": "Pelo CST. Agora ficou claro.",
       "efeitos": {
@@ -8688,7 +8688,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Lanço os créditos à mão no fim do mês",
+      "texto": "Lanço os créditos de PIS e COFINS à mão no fim do mês, separando os insumos numa planilha",
       "feedback": "Trabalhoso e sujeito a erro: a configuração do produto resolve para sempre.",
       "reacao": "Todo mês à mão...",
       "efeitos": {
@@ -8700,7 +8700,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Deixo tudo com crédito, a Receita que confira",
+      "texto": "Deixo tudo com crédito, que é mais simples de configurar nos produtos, e a Receita que confira se for o caso",
       "feedback": "Crédito indevido em uso e consumo é risco fiscal.",
       "reacao": "Mais crédito, melhor!",
       "efeitos": {
@@ -8737,7 +8737,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Contamos as notas uma a uma na listagem",
+      "texto": "Contamos as notas uma a uma na listagem e comparamos com a pasta de XMLs",
       "feedback": "Demorado e sem necessidade: o valor total já confere.",
       "reacao": "Uma, duas, três...",
       "efeitos": {
@@ -8749,7 +8749,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Digo que se importou sem erro, está tudo certo",
+      "texto": "Digo que, se a importação terminou sem nenhum erro na tela, todas as notas da pasta entraram e o mês está completo",
       "feedback": "Pode faltar XML na pasta (zip dentro de zip, arquivo corrompido). Sempre confira o total.",
       "reacao": "Então não preciso conferir!",
       "efeitos": {
@@ -8786,7 +8786,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Reapuramos o mês para ver se aparece",
+      "texto": "Reapuramos janeiro para ver se o IRPJ e a CSLL aparecem no demonstrativo",
       "feedback": "Reapurar não muda a regra: aparecem no fim do trimestre.",
       "reacao": "Reapurando...",
       "efeitos": {
@@ -8798,7 +8798,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Cadastramos os impostos de novo no parâmetro",
+      "texto": "Cadastramos o IRPJ e a CSLL de novo nos parâmetros de impostos, porque devem ter se perdido na importação do perfil",
       "feedback": "Desnecessário e arriscado: o comportamento é normal.",
       "reacao": "Cadastrado de novo!",
       "efeitos": {
@@ -8835,7 +8835,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Lanço o crédito na apuração do mês",
+      "texto": "Lanço o saldo credor como crédito na apuração deste mês, que o efeito é o mesmo",
       "feedback": "Distorce a apuração e não aparece corretamente na EFD.",
       "reacao": "Na apuração, então.",
       "efeitos": {
@@ -8847,7 +8847,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Digito o valor e pronto",
+      "texto": "Digito o valor do saldo credor no campo e pronto, que o sistema desconta nos próximos meses sozinho, sem mais nada",
       "feedback": "O saldo não sai na EFD sem competência e tipo de crédito.",
       "reacao": "Digitado!",
       "efeitos": {
@@ -8884,7 +8884,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Ignoramos: deixa ele voltar invalidado",
+      "texto": "Ignoramos: o R-1000 volta invalidado, mas os outros eventos do Reinf seguem normalmente todo mês",
       "feedback": "Funciona, mas o erro recorrente confunde o cliente todo mês.",
       "reacao": "Vou ignorar então.",
       "efeitos": {
@@ -8896,7 +8896,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Excluímos o cadastro da empresa no Reinf e mandamos de novo",
+      "texto": "Excluímos o cadastro da empresa no Reinf e mandamos o R-1000 de novo, do zero, com os dados conferidos",
       "feedback": "Não resolve: o evento já existe no e-CAC.",
       "reacao": "Excluí...",
       "efeitos": {
@@ -8921,7 +8921,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: o sistema gera a partir do movimento. Configuramos imóveis e contratos (dá para importar por planilha) e excluímos a parte manual para não duplicar",
+      "texto": "O sistema gera a partir do movimento: cadastramos imóveis e contratos e tiramos os totais digitados à mão",
       "feedback": "Apuração \"por fora\" duplica com a gerada pelo sistema. A soma das áreas das unidades precisa fechar com a área total.",
       "reacao": "Planilha de imóveis, beleza.",
       "efeitos": {
@@ -8933,7 +8933,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Continuamos digitando este ano e mudamos no próximo",
+      "texto": "Continuamos digitando os totais este ano, como ela já conhece, e passamos a gerar pelo sistema no ano que vem",
       "feedback": "Possível, mas perde a automação. E a coleta de dados deve ser antecipada.",
       "reacao": "Ano que vem, então.",
       "efeitos": {
@@ -8945,7 +8945,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode manter os totais digitados e também gerar pelo sistema",
+      "texto": "Pode manter os totais digitados como sempre fez e também gerar pelo sistema, um complementa o outro",
       "feedback": "Duplica as informações na declaração.",
       "reacao": "Os dois, então!",
       "efeitos": {
@@ -8970,7 +8970,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Sim: basta ativar que apura automaticamente. E conferimos o CRC do contador no formato \"SP123456/O-0\"",
+      "texto": "Sim: ao ativar, ela apura as notas já lançadas. E conferimos o CRC do contador no formato SP123456/O-0",
       "feedback": "Ativar a DMED já apura o que foi lançado. Se mudar a vigência para data antiga, refazer a apuração. O CRC tem formato próprio.",
       "reacao": "Então é só ativar. Ótimo.",
       "efeitos": {
@@ -8982,7 +8982,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Relançamos as notas para garantir",
+      "texto": "Relançamos as notas do mês depois de ativar, para garantir que entrem na DMED",
       "feedback": "Retrabalho: as notas já são consideradas.",
       "reacao": "Relançar tudo?",
       "efeitos": {
@@ -8994,7 +8994,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Não: só pega notas lançadas depois de ativar",
+      "texto": "Não: a DMED só considera as notas lançadas depois da ativação, as anteriores ficam de fora",
       "feedback": "Errado: ativar já apura automaticamente as notas lançadas.",
       "reacao": "Então perdi as antigas...",
       "efeitos": {
@@ -9171,7 +9171,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Peço para o contador estornar a diferença no fim do mês",
+     "texto": "Peço para o contador estornar a diferença no fim do mês e mantemos as baixas como estão hoje",
      "feedback": "Corrige o saldo, mas o processo duplicado continua.",
      "reacao": "Ele estorna...",
      "efeitos": {
@@ -9183,7 +9183,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Paramos de baixar no Fiscal: o contador que resolva",
+     "texto": "Paramos de baixar os impostos no Fiscal e deixamos as baixas só com o contador, pelo extrato, que assim não tem como duplicar",
      "feedback": "Perde o controle dos impostos no Fiscal sem resolver a regra.",
      "reacao": "Problema dele!",
      "efeitos": {
@@ -9209,7 +9209,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: impostos novos (como 183 e 184) entram no acumulador, na aba Impostos. Assim todas as notas futuras já saem certas",
+      "texto": "Impostos novos (como 183 e 184) entram no acumulador, na aba Impostos, e as próximas notas já saem certas",
       "feedback": "A advertência \"imposto não está no acumulador\" se resolve no acumulador, não nota a nota.",
       "reacao": "No acumulador, claro.",
       "efeitos": {
@@ -9221,7 +9221,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Ajusto as notas deste mês e vemos depois",
+      "texto": "Ajusto os impostos nas notas deste mês e vemos o acumulador numa próxima sessão",
       "feedback": "Resolve o mês; a advertência volta.",
       "reacao": "Depois eu vejo.",
       "efeitos": {
@@ -9233,7 +9233,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Ignoro a advertência",
+      "texto": "Ignoro a advertência, porque a nota foi importada e o imposto já está informado no XML do fornecedor",
       "feedback": "O imposto fica fora da apuração.",
       "reacao": "Ignorado!",
       "efeitos": {
@@ -9258,7 +9258,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Configuro o CST por produto: insumo com CST 50 na entrada (com crédito) e uso e consumo com CST 70/98 (sem crédito)",
+      "texto": "Configuro o CST por produto: insumo com CST 50 na entrada (com crédito) e uso e consumo com CST 70 ou 98",
       "feedback": "No não cumulativo o crédito depende do CST do produto. A importação sozinha não traz os valores corretos.",
       "reacao": "Pelo CST. Agora ficou claro.",
       "efeitos": {
@@ -9270,7 +9270,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Lanço os créditos à mão no fim do mês",
+      "texto": "Lanço os créditos de PIS e COFINS à mão no fim do mês, separando os insumos numa planilha",
       "feedback": "Trabalhoso e sujeito a erro: a configuração do produto resolve para sempre.",
       "reacao": "Todo mês à mão...",
       "efeitos": {
@@ -9282,7 +9282,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Deixo tudo com crédito, a Receita que confira",
+      "texto": "Deixo tudo com crédito, que é mais simples de configurar nos produtos, e a Receita que confira se for o caso",
       "feedback": "Crédito indevido em uso e consumo é risco fiscal.",
       "reacao": "Mais crédito, melhor!",
       "efeitos": {
@@ -9307,7 +9307,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Altero, mas ajustando também os itens (estoque), para não divergir no SPED. Em lote, uso o utilitário de alterar impostos",
+      "texto": "Altero a capa e também os itens, para não divergir no SPED. Em lote, uso o utilitário de alterar impostos",
       "feedback": "Alterar o ICMS só na capa diverge capa x itens no SPED.",
       "reacao": "Capa e itens. Entendi.",
       "efeitos": {
@@ -9319,7 +9319,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Excluo a nota e digito tudo à mão",
+      "texto": "Excluo a nota e digito tudo de novo à mão, item por item, com o ICMS correto destacado",
       "feedback": "Retrabalho e risco de erro.",
       "reacao": "Digitar tudo de novo...",
       "efeitos": {
@@ -9331,7 +9331,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Altero só na capa, que é o que aparece",
+      "texto": "Altero só na capa da nota, que é o valor que vai para a apuração do ICMS e para a guia do mês, e o resto fica como está",
       "feedback": "A capa diverge dos itens e o SPED acusa.",
       "reacao": "Pronto, alterado!",
       "efeitos": {
@@ -9356,7 +9356,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: o parcelamento é feito no e-CAC. O Domínio controla e gera as guias das parcelas já negociadas, desde que o período esteja calculado no sistema",
+      "texto": "O parcelamento é feito no e-CAC. O Domínio controla e gera as guias das parcelas já negociadas",
       "feedback": "Parcelamento antigo, de período não calculado no Domínio, não vincula. Segunda e terceira parcelas só após virar o mês (Selic).",
       "reacao": "Negocia lá, controla aqui.",
       "efeitos": {
@@ -9368,7 +9368,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Fazemos tudo pelo e-CAC e esquecemos o Domínio",
+      "texto": "Fazemos tudo pelo e-CAC, do pedido às guias das parcelas, e deixamos o Domínio de fora desse processo",
       "feedback": "Perde o controle das parcelas e das guias.",
       "reacao": "Só no e-CAC...",
       "efeitos": {
@@ -9380,7 +9380,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim: ele negocia direto com a Receita",
+      "texto": "Sim: o Domínio faz o pedido de parcelamento direto com a Receita e já controla as parcelas",
       "feedback": "O parcelamento é no e-CAC.",
       "reacao": "Que prático!",
       "efeitos": {
@@ -9405,7 +9405,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Uma rotina para cada tipo (entrada, saída, cancelada, NFC, CT-e, serviços). E o computador fica ligado, logado e com o Domínio aberto no horário",
+      "texto": "Uma rotina para cada tipo de nota, com o computador ligado e o Domínio aberto e logado no horário",
       "feedback": "Misturar tipos na mesma rotina não é recomendado. Sem o Domínio aberto no horário, nada roda.",
       "reacao": "Uma por tipo. Beleza.",
       "efeitos": {
@@ -9417,7 +9417,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Importamos à mão mesmo, sem rotina",
+      "texto": "Importamos à mão mesmo, sem rotina, para ele ter controle de cada importação e conferir na hora",
       "feedback": "Perde a automação que o tópico ensina.",
       "reacao": "Manual de novo...",
       "efeitos": {
@@ -9429,7 +9429,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Uma rotina só, para tudo",
+      "texto": "Uma rotina só, com todos os tipos de nota marcados, para ficar mais simples de acompanhar e manter",
       "feedback": "Misturar tipos gera falhas de importação.",
       "reacao": "Uma rotina, prontinho!",
       "efeitos": {
@@ -9597,7 +9597,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Faço o lançamento pela matriz por enquanto e vejo isso depois",
+     "texto": "Faço o lançamento pela matriz por enquanto, para não travar a cliente, e vejo a filial depois",
      "feedback": "Contorna hoje, mas a filial continua sem plano e o problema volta amanhã.",
      "reacao": "Tá... mas amanhã eu vou estar sozinho.",
      "efeitos": {
@@ -9609,7 +9609,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Cadastro de novo, na filial, todas as contas que faltam",
+     "texto": "Cadastro na filial todas as contas que faltam, copiando do plano da matriz, para o lançamento passar ainda hoje",
      "feedback": "Duplicar o plano na filial quebra a centralização e gera retrabalho. A causa é o compartilhamento nos parâmetros.",
      "reacao": "Isso vai levar o dia todo...",
      "efeitos": {
@@ -9647,7 +9647,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Importo o da matriz e ajustamos depois",
+      "texto": "Importo o perfil da matriz para ganhar tempo e ajustamos a filial depois",
       "feedback": "Ajustar depois dá trabalho: o plano próprio precisa ser excluído.",
       "reacao": "Depois a gente vê...",
       "efeitos": {
@@ -9659,7 +9659,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode importar o mesmo, é tudo igual",
+      "texto": "Pode importar o mesmo perfil da matriz, já que as duas empresas têm a mesma atividade e usam o mesmo plano de contas",
       "feedback": "Leva plano de contas e impede a centralização da filial.",
       "reacao": "Importado!",
       "efeitos": {
@@ -9684,7 +9684,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "O mínimo: tipo de contabilidade, data de início, validações de lançamento e natureza das contas. E não alteramos a máscara depois de começar",
+      "texto": "O mínimo: tipo de contabilidade, data de início, validações e natureza das contas. E a máscara não muda depois",
       "feedback": "Com o mínimo configurado já se lança. Máscara e estrutura de natureza não devem mudar com lançamentos gravados.",
       "reacao": "O mínimo, então. Ótimo.",
       "efeitos": {
@@ -9696,7 +9696,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Configuramos tudo agora, aba por aba",
+      "texto": "Configuramos todos os parâmetros agora, aba por aba, antes de qualquer lançamento, para não esquecer nada",
       "feedback": "Funciona, mas consome a sessão com parâmetros que nem serão usados agora.",
       "reacao": "Nossa, quanta aba...",
       "efeitos": {
@@ -9708,7 +9708,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode lançar e configurar depois, inclusive a máscara",
+      "texto": "Pode lançar já e configurar os parâmetros depois, inclusive a máscara do plano",
       "feedback": "Alterar a máscara durante o uso interfere no cadastro de contas e nos relatórios.",
       "reacao": "Bora lançar!",
       "efeitos": {
@@ -9733,7 +9733,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: os códigos precisam ser idênticos aos da Folha. E evitamos cadastrar demais, porque centro de custo não tem inativação",
+      "texto": "Não: os códigos precisam ser idênticos aos da Folha. E criamos só os necessários, porque não há inativação",
       "feedback": "Códigos iguais garantem a integração. Rateio: deixe em branco na conta para ter flexibilidade.",
       "reacao": "Iguais aos da folha. Anotado.",
       "efeitos": {
@@ -9745,7 +9745,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Pode, depois fazemos um de-para",
+      "texto": "Pode criar com outros códigos, e depois fazemos um de-para na integração da folha todo mês",
       "feedback": "Cria uma etapa de conversão desnecessária todo mês.",
       "reacao": "De-para...",
       "efeitos": {
@@ -9757,7 +9757,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode, não tem relação com a folha",
+      "texto": "Pode, os centros de custo da contabilidade não têm relação nenhuma com os da folha de pagamento",
       "feedback": "A integração da folha usa os mesmos códigos.",
       "reacao": "Ótimo, faço do meu jeito!",
       "efeitos": {
@@ -9782,7 +9782,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "F4, um clique numa conta de banco analítica e Ctrl+A: a classificação vem pronta. Conta geral do escritório se cria na 9995 e se replica",
+      "texto": "F4, um clique numa conta de banco analítica e Ctrl+A: a classificação vem pronta. Conta geral se cria na 9995",
       "feedback": "O botão Novo pede a classificação manual. F4 + Ctrl+A traz classificação e referencial prontos. Contas gerais ficam na 9995 (Padrão Geral).",
       "reacao": "Ctrl+A! Isso sim é rápido.",
       "efeitos": {
@@ -9794,7 +9794,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Uso o botão Novo e digitamos a classificação",
+      "texto": "Uso o botão Novo no plano de contas e digitamos a classificação da conta do banco, nível por nível, até a analítica",
       "feedback": "Funciona, mas é o caminho mais lento.",
       "reacao": "Hum, demorou.",
       "efeitos": {
@@ -9806,7 +9806,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Crio direto na empresa com o código 10500",
+      "texto": "Crio a conta do banco direto na empresa, com o código 10500, que está livre",
       "feedback": "Os códigos de 10000 a 10999 são reservados para clientes e fornecedores criados automaticamente pelo Fiscal.",
       "reacao": "Pronto, criada!",
       "efeitos": {
@@ -9875,7 +9875,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Explico que o plano Domínio já vem com a integração da folha e das notas configurada. Com plano próprio, configuramos tudo do zero, e trocar depois exige ajustar demonstrativos e integrações",
+      "texto": "O plano Domínio já vem integrado com folha e notas. Com plano próprio, configuramos tudo do zero",
       "feedback": "O plano Domínio já está integrado. A grade alerta: trocar o plano exige refazer demonstrativos e as integrações fiscal e folha.",
       "reacao": "Integração pronta? Então vou de Domínio.",
       "efeitos": {
@@ -9887,7 +9887,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Trazemos o dele e vemos como fica",
+      "texto": "Trazemos o plano dele e vamos ajustando as integrações com a folha e o fiscal conforme aparecerem",
       "feedback": "Possível, mas sem explicar o impacto nas integrações.",
       "reacao": "Vamos ver...",
       "efeitos": {
@@ -9899,7 +9899,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Apagamos o plano Domínio e importamos o dele",
+      "texto": "Apagamos o plano Domínio e importamos o dele no lugar, para ficar exatamente como ele está acostumado",
       "feedback": "Apagar o plano inteiro destrói as parametrizações fiscal e folha.",
       "reacao": "Apagado!",
       "efeitos": {
@@ -9936,7 +9936,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Sim, mas dá para copiar e colar",
+      "texto": "Sim, mas dá para copiar e colar o histórico do mês anterior e só trocar o mês e o ano",
       "feedback": "Funciona, mas a variável faz isso sozinha.",
       "reacao": "Copiar e colar...",
       "efeitos": {
@@ -9948,7 +9948,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Deixa o histórico em branco que é mais rápido",
+      "texto": "Deixo o histórico em branco, que é mais rápido e o valor já diz tudo",
       "feedback": "Lançamento sem histórico atrapalha a conferência, e pode travar se o histórico for obrigatório.",
       "reacao": "Em branco!",
       "efeitos": {
@@ -10009,7 +10009,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Explico que no Domínio débito e crédito vão no mesmo lançamento. Para vários, uso \"vários débitos para vários créditos\" e o rodapé mostra a diferença",
+      "texto": "No Domínio débito e crédito vão juntos. Para vários, uso \"vários débitos para vários créditos\"",
       "feedback": "O Domínio exige a contrapartida no mesmo lançamento e confere se débito = crédito.",
       "reacao": "Fecha tudo de uma vez. Até melhor.",
       "efeitos": {
@@ -10021,7 +10021,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Sugiro importar os lançamentos por planilha",
+      "texto": "Sugiro importar os lançamentos por planilha, que aí ela monta débito e crédito no Excel",
       "feedback": "Não responde a dúvida e desvia do tópico.",
       "reacao": "Planilha?",
       "efeitos": {
@@ -10033,7 +10033,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Digo que dá: lança o débito agora e completa depois",
+      "texto": "Digo que dá: ela lança o débito agora e completa o crédito depois, na mesma tela de lançamentos",
       "feedback": "O sistema não grava débito sem crédito.",
       "reacao": "Não tá deixando gravar!",
       "efeitos": {
@@ -10059,7 +10059,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Corrijo os dois pontos: data 31/12 do ano anterior e depreciação acumulada no crédito (redutora do ativo). O sistema só grava com diferença zero",
+      "texto": "Data 31/12 do ano anterior e depreciação no crédito, porque é redutora do ativo. Só grava com diferença zero",
       "feedback": "Saldo inicial na data do último balanço, só Ativo e Passivo. Depreciação acumulada é redutora do ativo: vai no crédito.",
       "reacao": "Ainda bem que você viu!",
       "efeitos": {
@@ -10071,7 +10071,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Corrijo a data e deixamos a depreciação para depois",
+      "texto": "Corrijo a data para 31/12 do ano anterior e deixamos a depreciação para conferir com o contador depois do lançamento",
       "feedback": "Com a depreciação no débito, a diferença não zera e o lançamento não grava.",
       "reacao": "A diferença continua aqui...",
       "efeitos": {
@@ -10083,7 +10083,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Deixo lançar assim para ganhar tempo",
+      "texto": "Deixo lançar assim para ganhar tempo e ajustamos o saldo e a depreciação no fechamento do ano",
       "feedback": "Data errada desloca o saldo, e a depreciação no débito impede a diferença de zerar.",
       "reacao": "Por que não zera?",
       "efeitos": {
@@ -10171,7 +10171,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: ajustamos no módulo de origem e regeramos a integração. Alterado no contábil, perde o vínculo e duplica ao regerar",
+      "texto": "Não: ajustamos no módulo de origem e regeramos. Alterado no contábil, perde o vínculo e duplica depois",
       "feedback": "Lançamento de Fiscal ou Folha se corrige na origem.",
       "reacao": "Na origem, entendi.",
       "efeitos": {
@@ -10183,7 +10183,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Excluo o lançamento e lanço manualmente",
+      "texto": "Excluo o lançamento que veio do Fiscal e lanço de novo manualmente, certo",
       "feedback": "Perde o vínculo com a origem.",
       "reacao": "Lancei à mão.",
       "efeitos": {
@@ -10195,7 +10195,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode alterar aqui mesmo, é mais rápido",
+      "texto": "Pode alterar aqui mesmo no contábil, é mais rápido do que voltar no Fiscal e regerar a integração",
       "feedback": "Perde o vínculo e duplica na próxima regeração.",
       "reacao": "Alterado!",
       "efeitos": {
@@ -10220,7 +10220,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Alteramos a data de cadastro das contas para uma data antiga. E daqui para frente importamos os XMLs do menor para o maior mês",
+      "texto": "Alteramos a data de cadastro das contas para uma data antiga e importamos os XMLs do menor para o maior mês",
       "feedback": "O Fiscal importou setembro antes de agosto e criou a conta com data de setembro.",
       "reacao": "Agora entendi o porquê.",
       "efeitos": {
@@ -10232,7 +10232,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Lanço em setembro mesmo",
+      "texto": "Lanço em setembro mesmo, que é quando a conta passou a existir",
       "feedback": "Desloca o lançamento de competência.",
       "reacao": "Setembro, então.",
       "efeitos": {
@@ -10244,7 +10244,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Crio outra conta para o mesmo fornecedor com data antiga",
+      "texto": "Crio outra conta para o mesmo fornecedor, com data de cadastro antiga, só para conseguir lançar o mês de agosto",
       "feedback": "Duplica o fornecedor no plano.",
       "reacao": "Criei outra!",
       "efeitos": {
@@ -10281,7 +10281,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Vinculamos todas, por garantia",
+      "texto": "Vinculamos todas as contas, uma por uma, por garantia, antes da ECD",
       "feedback": "Trabalho desnecessário: o plano Domínio já vem pronto.",
       "reacao": "Todas...",
       "efeitos": {
@@ -10293,7 +10293,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Não precisa vincular nenhuma",
+      "texto": "Não precisa vincular nenhuma conta, porque o plano referencial é usado só na ECF e o sistema faz sozinho",
       "feedback": "Contas novas e planos importados precisam do vínculo.",
       "reacao": "Que bom!",
       "efeitos": {
@@ -10318,7 +10318,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Sim: sem a apuração o estoque nunca baixa e fica sempre alto. O cliente informa o estoque final (inventário)",
+      "texto": "Sim: sem a apuração o estoque nunca baixa. O cliente informa o estoque final do inventário",
       "feedback": "A opção Saldo do Movimento raramente está correta. Refazer atualiza, não duplica.",
       "reacao": "Vou pedir o inventário.",
       "efeitos": {
@@ -10330,7 +10330,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Lanço o CMV à mão no fim do ano",
+      "texto": "Lanço o CMV à mão no fim do ano, com base no inventário que o cliente mandar",
       "feedback": "Possível, mas sem a apuração os meses ficam distorcidos.",
       "reacao": "No fim do ano...",
       "efeitos": {
@@ -10342,7 +10342,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Não precisa, o estoque se ajusta sozinho",
+      "texto": "Não precisa, o estoque se ajusta sozinho com as notas de entrada e saída que vêm do Fiscal todo mês",
       "feedback": "Sem apuração, o estoque nunca baixa.",
       "reacao": "Melhor ainda!",
       "efeitos": {
@@ -10367,7 +10367,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Se foi exclusão em lote, o Reincluir recupera só a última. Individual é irreversível. Por isso sempre filtramos pela origem antes de excluir",
+      "texto": "O Reincluir recupera só a última exclusão em lote; a individual é irreversível. Por isso filtramos antes",
       "feedback": "Período amplo sem filtro de origem exclui tudo. Duas exclusões seguidas perdem a primeira.",
       "reacao": "Vou sempre filtrar a origem.",
       "efeitos": {
@@ -10379,7 +10379,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Restauramos o backup",
+      "texto": "Restauramos o backup de ontem, que traz todos os lançamentos de volta",
       "feedback": "Funciona, mas perde o trabalho do dia.",
       "reacao": "Backup...",
       "efeitos": {
@@ -10391,7 +10391,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Fica tranquila, o sistema recupera tudo",
+      "texto": "Fica tranquila: o sistema guarda tudo, e o Reincluir recupera qualquer exclusão, em lote ou individual",
       "feedback": "Errado: só a última exclusão em lote.",
       "reacao": "Ufa!",
       "efeitos": {
@@ -10568,7 +10568,7 @@ window.CONTEUDO = {
    "opcoes": [
     {
      "nivel": "bom",
-     "texto": "Explico a causa: ela já tinha lançado à mão. Excluímos os lançamentos de origem Extrato bancário, reimportamos sem gerar lançamento e conciliamos",
+     "texto": "Ela já tinha lançado à mão: excluímos os lançamentos de origem Extrato bancário, reimportamos sem gerar lançamento e conciliamos",
      "feedback": "Com lançamentos manuais contra o banco, o extrato entra sem gerar lançamento, só para conciliar. Na exclusão, filtre pela origem.",
      "reacao": "Saldo certo de novo!",
      "efeitos": {
@@ -10580,7 +10580,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Excluo à mão, um por um, os lançamentos repetidos",
+     "texto": "Excluo à mão, um por um, os lançamentos repetidos, conferindo cada pagamento com o extrato do banco para não errar nenhum",
      "feedback": "Resolve, mas demora e arrisca excluir o lançamento errado. O filtro por origem é mais seguro.",
      "reacao": "Um por um...",
      "efeitos": {
@@ -10592,7 +10592,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Excluo todos os lançamentos do período, sem filtro, e começamos de novo",
+     "texto": "Excluo todos os lançamentos do período e importamos o extrato de novo, para começar do zero",
      "feedback": "Período amplo sem filtro de origem exclui TUDO, inclusive o que estava certo.",
      "reacao": "Sumiu tudo!",
      "efeitos": {
@@ -10618,7 +10618,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não sobrescreve: duplica. Excluímos os lançamentos do tipo \"Importado\" e reimportamos uma vez. E usamos sempre o código reduzido do Domínio",
+      "texto": "Não sobrescreve: duplica. Excluímos os lançamentos do tipo \"Importado\" e reimportamos uma vez, com o código reduzido",
       "feedback": "Importar duas vezes duplica. Código reduzido (ex.: 187), nunca a máscara completa nem o código do sistema antigo.",
       "reacao": "Duplica! Ainda bem que vi.",
       "efeitos": {
@@ -10630,7 +10630,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Excluo os repetidos um por um",
+      "texto": "Excluo os lançamentos repetidos um por um, conferindo com a planilha",
       "feedback": "Demorado: a exclusão por tipo Importado resolve.",
       "reacao": "Um por um...",
       "efeitos": {
@@ -10642,7 +10642,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sobrescreve, pode ficar tranquila",
+      "texto": "Sobrescreve: a segunda importação substitui a primeira, então o balancete continua certo, pode ficar bem tranquila",
       "feedback": "Errado: duplica e o balancete dobra.",
       "reacao": "Que bom!",
       "efeitos": {
@@ -10679,7 +10679,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Digitamos o extrato à mão",
+      "texto": "Digitamos o extrato à mão no sistema a partir do PDF do banco",
       "feedback": "Funciona, mas perde a automação.",
       "reacao": "À mão...",
       "efeitos": {
@@ -10691,7 +10691,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Importa sim, é só selecionar o PDF",
+      "texto": "Importa sim, é só selecionar o arquivo PDF do banco no lugar do OFX na tela de importação",
       "feedback": "PDF não importa.",
       "reacao": "Selecionei!",
       "efeitos": {
@@ -10716,7 +10716,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Lançamento manual não vai sozinho para a Contabilidade Digital: conciliamos em Movimentos > Conciliação > Bancária. E nunca usamos \"Desconsiderar\"",
+      "texto": "Lançamento manual não vai sozinho: conciliamos em Movimentos > Conciliação > Bancária, sem \"Desconsiderar\"",
       "feedback": "Conciliar é obrigatório para lançamento manual. \"Desconsiderar\" altera saldo e gera divergência.",
       "reacao": "Conciliar, anotado.",
       "efeitos": {
@@ -10728,7 +10728,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Lanço a tarifa de novo",
+      "texto": "Lanço a tarifa de novo, agora pela tela da Contabilidade Digital, para ela aparecer na conciliação",
       "feedback": "Duplica a tarifa.",
       "reacao": "Lancei de novo.",
       "efeitos": {
@@ -10740,7 +10740,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Uso \"Desconsiderar\" para sumir a pendência",
+      "texto": "Uso \"Desconsiderar\" na pendência do extrato, para ela sumir da lista e a conciliação fechar",
       "feedback": "Altera o saldo e gera divergência.",
       "reacao": "Sumiu!",
       "efeitos": {
@@ -10765,7 +10765,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Desmarcamos o critério de data e usamos só valor e tipo: o sistema só concilia quando os critérios marcados são exatamente iguais",
+      "texto": "Desmarcamos o critério de data e conciliamos só por valor e tipo, que são os que batem com o banco",
       "feedback": "Critérios marcados precisam bater exatamente.",
       "reacao": "Valor e tipo. Funcionou!",
       "efeitos": {
@@ -10777,7 +10777,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Conciliamos tudo manualmente",
+      "texto": "Conciliamos tudo manualmente, lançamento por lançamento, com o extrato",
       "feedback": "Funciona, mas é lento.",
       "reacao": "Manual...",
       "efeitos": {
@@ -10789,7 +10789,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Alteramos as datas dos lançamentos para bater",
+      "texto": "Alteramos as datas dos lançamentos no Domínio para baterem com as do extrato do banco e conciliamos de novo",
       "feedback": "Desloca a competência.",
       "reacao": "Alterei!",
       "efeitos": {
@@ -10814,7 +10814,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Simples não é obrigado: só habilitamos se a empresa enviar. Se enviar, marcamos para não gerar o I051 (plano referencial)",
+      "texto": "Simples não é obrigado: habilitamos só se a empresa enviar, e aí sem gerar o I051 (plano referencial)",
       "feedback": "Simples Nacional não é obrigado à ECD. Se for gerar, mês sem movimento precisa de lançamento mínimo.",
       "reacao": "Só se enviar. Entendi.",
       "efeitos": {
@@ -10826,7 +10826,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Habilitamos para todas, por garantia",
+      "texto": "Habilitamos a ECD para todas as empresas do escritório, por garantia, inclusive as do Simples Nacional",
       "feedback": "Gera obrigação de manter parâmetros que ninguém vai usar.",
       "reacao": "Todas...",
       "efeitos": {
@@ -10838,7 +10838,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "É obrigado, igual Presumido",
+      "texto": "É obrigado sim, do mesmo jeito que as empresas do Lucro Presumido e do Lucro Real entregam",
       "feedback": "Informação errada.",
       "reacao": "Vou entregar!",
       "efeitos": {
@@ -10863,7 +10863,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Puxa as apurações do Fiscal, por isso a apuração fiscal e a contabilização precisam bater. Conferimos antes",
+      "texto": "Puxa as apurações do Fiscal, por isso conferimos antes se a apuração e a contabilização batem",
       "feedback": "Lançamento de R$ 1.000 precisa ser base fiscal de R$ 1.000.",
       "reacao": "Conferir antes. Anotado.",
       "efeitos": {
@@ -10875,7 +10875,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Geramos e vemos o que o validador acusa",
+      "texto": "Geramos a ECF e vemos o que o validador acusa, corrigindo as diferenças depois",
       "feedback": "O validador acusa, mas a conferência antes evita retrabalho.",
       "reacao": "Vamos ver...",
       "efeitos": {
@@ -10887,7 +10887,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Puxa tudo, não precisa conferir",
+      "texto": "Puxa tudo sozinha do Fiscal e do contábil, então não precisa conferir nada antes de gerar",
       "feedback": "Diferenças entre fiscal e contábil aparecem na ECF.",
       "reacao": "Ótimo!",
       "efeitos": {
@@ -10912,7 +10912,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: o sistema avisa as rubricas não configuradas. Configuramos só as usadas e integramos de novo",
+      "texto": "O sistema avisa as rubricas sem configuração: configuramos as usadas e integramos de novo",
       "feedback": "Rubrica não configurada não integra. Precisa configurar só as efetivamente usadas.",
       "reacao": "Só as usadas. Ok.",
       "efeitos": {
@@ -10924,7 +10924,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Lanço essas rubricas à mão no contábil",
+      "texto": "Lanço essas rubricas à mão no contábil, com os valores do resumo da folha, e fecho o mês normalmente",
       "feedback": "Resolve o mês, mas o aviso volta.",
       "reacao": "À mão...",
       "efeitos": {
@@ -10936,7 +10936,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Ignoro, depois o contador ajusta",
+      "texto": "Ignoro as rubricas que não foram, porque o contador ajusta as diferenças no fechamento",
       "feedback": "O balancete fica incompleto.",
       "reacao": "Ignorado!",
       "efeitos": {
@@ -10961,7 +10961,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: a importação já gera a contabilidade. Regeramos só depois de alterar acumulador, conta ou parâmetro, sempre com Regerar + Gravar",
+      "texto": "A importação já gera a contabilidade. Regeramos só depois de alterar acumulador, conta ou parâmetro",
       "feedback": "Regerar sem gravar não salva nada. Alterou só a aba Contabilidade do acumulador? Regerar. Aba Impostos? Reapurar.",
       "reacao": "Só quando mudar algo.",
       "efeitos": {
@@ -10973,7 +10973,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Regeramos todo mês, por garantia",
+      "texto": "Regeramos a contabilidade todo mês, depois de cada importação, por garantia",
       "feedback": "Não estraga, mas é trabalho a mais.",
       "reacao": "Todo mês...",
       "efeitos": {
@@ -10985,7 +10985,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim, sempre, e não precisa gravar",
+      "texto": "Sim, sempre depois de importar: basta clicar em Regerar, que o sistema já salva a contabilidade sozinho",
       "feedback": "Regerar sem gravar não salva nada.",
       "reacao": "Regerei!",
       "efeitos": {
@@ -11010,7 +11010,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: trimestral no Lucro Real e anual nos demais. E zeramento e fechamento são coisas separadas: o fechamento bloqueia alterações",
+      "texto": "Não: é trimestral no Lucro Real e anual nos demais. E o fechamento é uma rotina separada",
       "feedback": "Para desfazer, excluir duas vezes: zeramento e transferência de lucro/prejuízo.",
       "reacao": "Separados. Entendi.",
       "efeitos": {
@@ -11022,7 +11022,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Fazemos todo mês para garantir",
+      "texto": "Fazemos o zeramento todo mês, para garantir que o resultado fique sempre em dia no balancete",
       "feedback": "Desnecessário e complica ajustes.",
       "reacao": "Todo mês...",
       "efeitos": {
@@ -11034,7 +11034,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sim, e o fechamento acontece junto",
+      "texto": "Sim, todo mês, e o fechamento do período acontece junto com o zeramento, na mesma rotina",
       "feedback": "Zeramento e fechamento são separados.",
       "reacao": "Junto!",
       "efeitos": {
@@ -11059,7 +11059,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Aqui são separados: o fechamento (Controle > Fechamento) bloqueia alterações e o zeramento encerra o resultado",
+      "texto": "Aqui são separados: o fechamento bloqueia alterações e o zeramento encerra o resultado",
       "feedback": "No Contmatic são juntos; no Domínio, separados. Zeramento importado do sistema anterior deve ser excluído antes de refazer.",
       "reacao": "Separados, anotado.",
       "efeitos": {
@@ -11071,7 +11071,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Faço os dois juntos, igual no Contmatic",
+      "texto": "Faço os dois juntos no fim do ano, do mesmo jeito que ela fazia no Contmatic",
       "feedback": "No Domínio são duas rotinas.",
       "reacao": "Junto...",
       "efeitos": {
@@ -11083,7 +11083,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Só o fechamento resolve tudo",
+      "texto": "Só o fechamento resolve tudo: ele bloqueia o período e já encerra o resultado do exercício",
       "feedback": "Sem zeramento, o resultado não é encerrado.",
       "reacao": "Só fechei!",
       "efeitos": {
@@ -11241,7 +11241,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "ok",
-     "texto": "Lançamos essas rubricas à mão no contábil",
+     "texto": "Lançamos essas três rubricas à mão no contábil, para fechar o mês hoje sem depender da integração",
      "feedback": "Resolve o mês, mas o aviso volta todo mês.",
      "reacao": "Todo mês à mão...",
      "efeitos": {
@@ -11253,7 +11253,7 @@ window.CONTEUDO = {
     },
     {
      "nivel": "armadilha",
-     "texto": "Configuro as três na mesma conta genérica, só para passar",
+     "texto": "Configuro as três rubricas na mesma conta genérica, só para a integração passar hoje, e o contador reclassifica tudo no fechamento do mês",
      "feedback": "Débito e crédito errados no balancete. Configure com o contador.",
      "reacao": "Passou!",
      "efeitos": {
@@ -11291,7 +11291,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Melhor não mexer para não arriscar",
+      "texto": "Melhor não mexer na configuração agora, para não arriscar o cálculo da folha",
       "feedback": "Sem configurar, a folha não integra.",
       "reacao": "Não mexo...",
       "efeitos": {
@@ -11303,7 +11303,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Muda sim, cuidado com os valores",
+      "texto": "Muda sim: qualquer alteração nessa configuração recalcula a folha do mês, então cuidado com os valores",
       "feedback": "Informação errada que trava o tópico.",
       "reacao": "Que medo!",
       "efeitos": {
@@ -11328,7 +11328,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Explico a troca: analítica é mais difícil de montar e muito mais fácil de conferir (um lançamento por rubrica). Sintética é o contrário",
+      "texto": "Analítica dá mais trabalho para montar e é bem mais fácil de conferir. Sintética é o contrário",
       "feedback": "A escolha impacta a conferência do contador todo mês.",
       "reacao": "Analítica, então.",
       "efeitos": {
@@ -11340,7 +11340,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Tanto faz",
+      "texto": "Tanto faz: as duas levam exatamente os mesmos valores para a contabilidade no fim do mês",
       "feedback": "A escolha muda a conferência de todo mês.",
       "reacao": "Tanto faz...",
       "efeitos": {
@@ -11352,7 +11352,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Sintética sempre, é mais rápido",
+      "texto": "Sintética sempre, porque é mais rápida de montar e o balancete fica mais limpo",
       "feedback": "Rápido de montar, difícil de conferir.",
       "reacao": "Sintética!",
       "efeitos": {
@@ -11377,7 +11377,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Calculamos a provisão antes e integramos marcando \"Exportar provisão\". Só integra com o período apurado, e sobrescreve, não duplica",
+      "texto": "Calculamos a provisão antes e integramos marcando \"Exportar provisão\". Só integra com o período apurado",
       "feedback": "Sem cálculo e sem a marcação, a provisão não chega ao contábil.",
       "reacao": "Agora apareceu!",
       "efeitos": {
@@ -11389,7 +11389,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Lanço a provisão à mão no contábil",
+      "texto": "Lanço a provisão de férias à mão no contábil, com o valor do relatório",
       "feedback": "Perde a integração.",
       "reacao": "À mão...",
       "efeitos": {
@@ -11401,7 +11401,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Provisão não integra, é sempre manual",
+      "texto": "A provisão de férias não integra com a contabilidade, ela é sempre lançada manualmente pelo contador no fim do mês",
       "feedback": "Integra, sim, marcando \"Exportar provisão\".",
       "reacao": "Sempre manual, então.",
       "efeitos": {
@@ -11438,7 +11438,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Lançamos as notas à mão",
+      "texto": "Lançamos as notas do mês à mão na contabilidade para não atrasar o fechamento",
       "feedback": "Trata o sintoma.",
       "reacao": "À mão...",
       "efeitos": {
@@ -11450,7 +11450,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Reimportamos todas as notas",
+      "texto": "Reimportamos todas as notas do mês, que a integração volta a funcionar",
       "feedback": "Não resolve: o parâmetro continua desmarcado.",
       "reacao": "Reimportei!",
       "efeitos": {
@@ -11475,7 +11475,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não: em branco, o sistema cria uma conta por cliente ou fornecedor (analítico). Preenchida, usa uma conta genérica (sintético)",
+      "texto": "Não: em branco, cria uma conta por cliente ou fornecedor. Preenchida, usa uma conta genérica",
       "feedback": "A escolha define se cada cliente/fornecedor tem conta própria.",
       "reacao": "Em branco é analítico. Entendi.",
       "efeitos": {
@@ -11487,7 +11487,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Preencho com qualquer conta para não ficar vazio",
+      "texto": "Preencho com uma conta qualquer de fornecedores, só para o campo não ficar vazio no acumulador",
       "feedback": "Muda o comportamento sem querer.",
       "reacao": "Preenchi.",
       "efeitos": {
@@ -11499,7 +11499,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "É erro, preencha com a conta 10000",
+      "texto": "É erro: preencha com a conta 10000, que é a conta padrão de fornecedores para todas as notas",
       "feedback": "Os códigos 10000 a 10999 são criados automaticamente pelo Fiscal.",
       "reacao": "Preenchido!",
       "efeitos": {
@@ -11524,7 +11524,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não replica sozinho: usamos o botão Replicar nos históricos e copiamos as vigências dos acumuladores entre as empresas",
+      "texto": "Não replica sozinho: usamos o Replicar dos históricos e copiamos as vigências dos acumuladores",
       "feedback": "A configuração não replica automaticamente.",
       "reacao": "Replicar, anotado.",
       "efeitos": {
@@ -11536,7 +11536,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Refazemos tudo na filial",
+      "texto": "Refazemos todos os históricos e vigências na filial, um por um, copiando da matriz",
       "feedback": "Funciona, mas o Replicar faz isso.",
       "reacao": "Tudo de novo...",
       "efeitos": {
@@ -11548,7 +11548,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Vem igual automaticamente",
+      "texto": "Vem igual automaticamente, porque a filial usa a mesma configuração cadastrada na matriz",
       "feedback": "Não vem: a filial fica sem configuração.",
       "reacao": "Ótimo!",
       "efeitos": {
@@ -11573,7 +11573,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "A integração contábil usa a conta do acumulador. A conta da importação serve só para o SPED Fiscal",
+      "texto": "A integração usa a conta do acumulador. A conta da aba Produtos serve só para o SPED Fiscal",
       "feedback": "Confundir as duas é causa comum de lançamento na conta errada.",
       "reacao": "Do acumulador. Claro.",
       "efeitos": {
@@ -11585,7 +11585,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "As duas valem, o sistema escolhe",
+      "texto": "As duas valem: o sistema escolhe sozinho a mais específica na hora da integração",
       "feedback": "Só a do acumulador vai para a contabilidade.",
       "reacao": "As duas...",
       "efeitos": {
@@ -11597,7 +11597,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "A da importação",
+      "texto": "Vale a conta da importação, na aba Produtos, porque é a configuração mais específica de cada item",
       "feedback": "Errado: a da importação é para o SPED Fiscal.",
       "reacao": "Da importação!",
       "efeitos": {
@@ -11634,7 +11634,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Baixamos nos dois e conferimos depois",
+      "texto": "Baixamos nos dois lugares e conferimos o balancete no fim do mês para ver se ficou tudo certo",
       "feedback": "A conferência mostra, mas o retrabalho já aconteceu.",
       "reacao": "Depois...",
       "efeitos": {
@@ -11646,7 +11646,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Pode, quanto mais controle melhor",
+      "texto": "Pode: baixar nos dois lugares dá mais controle sobre o que foi pago",
       "feedback": "Duplica na contabilidade.",
       "reacao": "Ótimo!",
       "efeitos": {
@@ -11671,7 +11671,7 @@ window.CONTEUDO = {
     "opcoes": [
      {
       "nivel": "bom",
-      "texto": "Não duplica, sobrescreve. Se houver ajuste manual, marcamos \"não regerar alterados manualmente\". E sempre Regerar + Gravar",
+      "texto": "Não duplica, sobrescreve. Se houver ajuste manual, marcamos \"não regerar alterados manualmente\"",
       "feedback": "Período fechado não regera: abrir, regerar, gravar e fechar de novo.",
       "reacao": "Sobrescreve. Ufa.",
       "efeitos": {
@@ -11683,7 +11683,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "ok",
-      "texto": "Excluo os lançamentos antes de regerar",
+      "texto": "Excluo todos os lançamentos do período antes de regerar, para garantir que não fique nada duplicado",
       "feedback": "Desnecessário: a regeração sobrescreve.",
       "reacao": "Excluí antes.",
       "efeitos": {
@@ -11695,7 +11695,7 @@ window.CONTEUDO = {
      },
      {
       "nivel": "armadilha",
-      "texto": "Duplica, melhor nunca regerar",
+      "texto": "Duplica, por isso o melhor é nunca regerar depois que os lançamentos já foram integrados",
       "feedback": "Informação errada que impede corrigir a integração.",
       "reacao": "Nunca mais!",
       "efeitos": {
