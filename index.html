@@ -23,6 +23,30 @@
 
   <noscript><p style="color:#fff;text-align:center;padding:2rem">Este jogo precisa de JavaScript para funcionar.</p></noscript>
 
+  <div class="aviso-celular" id="aviso-celular" role="dialog" aria-modal="true" aria-labelledby="ac-titulo" hidden>
+    <div class="ac-caixa">
+      <div class="ac-ic">💻</div>
+      <h2 id="ac-titulo">MELHOR NO COMPUTADOR</h2>
+      <p>A Sala de Treinamento simula uma reunião com a tela do Domínio compartilhada e, no celular, tudo fica pequeno demais. Para a melhor experiência, abra este mesmo link no seu notebook.</p>
+      <a class="ac-btn" href="https://brunoleitetr.github.io/quizz-super-tecnico/">❓ JOGAR O QUIZ NO CELULAR</a>
+      <button class="ac-sec" id="ac-continuar" type="button">Continuar mesmo assim</button>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var celular = window.matchMedia && window.matchMedia("(pointer: coarse)").matches && Math.min(screen.width, screen.height) < 600;
+      var viu = false;
+      try { viu = sessionStorage.getItem("sala-aviso-celular") === "1"; } catch (e) {}
+      if (!celular || viu) return;
+      var av = document.getElementById("aviso-celular");
+      av.hidden = false;
+      document.getElementById("ac-continuar").addEventListener("click", function () {
+        av.hidden = true;
+        try { sessionStorage.setItem("sala-aviso-celular", "1"); } catch (e) {}
+      });
+    })();
+  </script>
+
   <script src="js/dados.js"></script>
   <script src="js/avatares.js"></script>
   <script src="js/dominio.js"></script>
