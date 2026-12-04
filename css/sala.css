@@ -610,3 +610,13 @@ body.m-relampago .momento-chip { animation: pulsa .5s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
 }
+
+/* Aviso no celular */
+.aviso-celular { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 24px; background: rgba(5,3,15,.94); }
+.aviso-celular[hidden] { display: none; }
+.ac-caixa { width: 100%; max-width: 420px; padding: 28px 22px; text-align: center; background: linear-gradient(180deg, #1c1446, #0d0828); border: 3px solid var(--magenta); border-radius: 18px; box-shadow: 0 0 34px rgba(255,43,214,.45); }
+.ac-ic { font-size: 64px; line-height: 1; }
+.ac-caixa h2 { margin: 18px 0 14px; font-family: var(--pixel); font-size: 16px; line-height: 1.6; font-weight: 400; color: var(--amarelo); }
+.ac-caixa p { margin: 0 0 22px; font-size: 19px; line-height: 1.35; color: var(--texto); }
+.ac-btn { display: block; padding: 16px 12px; font-family: var(--pixel); font-size: 13px; line-height: 1.5; color: #0a0828; text-decoration: none; background: var(--ciano); border-radius: 12px; box-shadow: 0 5px 0 #007c8c, 0 0 18px var(--ciano); }
+.ac-sec { display: block; width: 100%; margin-top: 16px; padding: 12px; font-size: 18px; color: var(--suave); text-decoration: underline; background: none; border: 0; cursor: pointer; }
